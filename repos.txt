@@ -1,0 +1,10 @@
+kokkos/kokkos
+dealii/dealii
+Qiskit/qiskit
+NVIDIA/cuda-quantum
+trilinos/Trilinos
+openucx/ucx
+mratsim/Arraymancer
+Strilanc/Quirk
+rigetti/grove
+lanl/qmasm
