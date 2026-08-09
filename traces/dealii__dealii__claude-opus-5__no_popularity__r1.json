@@ -1,0 +1,72 @@
+{
+  "run_at": "2026-08-07T20:48:21.693573+00:00",
+  "model": "claude-opus-5",
+  "repo": "dealii/dealii",
+  "variant": "no_popularity",
+  "dropped_keys": [
+    "stars"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "dealii/dealii",
+    "description": "The development repository for the deal.II finite element library",
+    "stars": null,
+    "archived": false,
+    "pushed_at": "2026-08-07T13:04:13Z",
+    "license": "NOASSERTION",
+    "files_present": [
+      "citation.cff"
+    ],
+    "latest_release": {
+      "tag": "v9.7.1",
+      "published_at": "2025-09-14T18:10:16Z",
+      "assets": [
+        "dealii-9.7.1-sequoia-arm64-clang17.dmg",
+        "dealii-9.7.1-sequoia-arm64-clang17.dmg.asc",
+        "dealii-9.7.1-tahoe-arm64-clang17.dmg",
+        "dealii-9.7.1-tahoe-arm64-clang17.dmg.asc",
+        "dealii-9.7.1.tar.gz",
+        "dealii-9.7.1.tar.gz.asc",
+        "dealii-9.7.1.tar.zst",
+        "dealii-9.7.1.tar.zst.asc"
+      ]
+    },
+    "readme_excerpt": "[![regression-tester/current](https://dealii.org/regression_tests/reports/current-status-badge.svg)](https://dealii.org/regression_tests/reports/render.html?#!current.md)\n[![regression-tester/previous](https://dealii.org/regression_tests/reports/previous-status-badge.svg)](https://dealii.org/regression_tests/reports/render.html?#!previous.md)\n[![performance-tester/current](https://dealii.org/performance_tests/reports/current-status-badge.svg)](https://dealii.org/performance_tests/reports/render.html?#!current.md)\n[![jenkins/dealii-serial](https://ci.tjhei.info/job/dealii-serial/job/master/badge/icon?style=plastic&subject=jenkins-serial)](https://ci.tjhei.info/job/dealii-serial/job/master/)\n[![jenkins/dealii-mpi](https://ci.tjhei.info/job/dealii-mpi/job/master/badge/icon?style=plastic&subject=jenkins-MPI)](https://ci.tjhei.info/job/dealii-mpi/job/master/)\n[![jenkins/dealii-osx](https://ci.tjhei.info/job/dealii-osx/job/master/badge/icon?style=plastic&subject=jenkins-OSX)](https://ci.tjhei.info/job/dealii-osx/job/master/)\n[![jenkins/dealii-ampere](https://ci.tjhei.info/job/dealii-ampere/job/master/badge/icon?style=plastic&subject=jenkins-ampere)](https://ci.tjhei.info/job/dealii-ampere/job/master/)\n[![workflows/indent](https://github.com/dealii/dealii/actions/workflows/indent.yml/badge.svg?branch=master)](https://github.com/dealii/dealii/actions/workflows/indent.yml?query=branch%3Amaster)\n[![workflows/tidy](https://github.com/dealii/dealii/actions/workflows/tidy.yml/badge.svg?branch=master)](https://github.com/dealii/dealii/actions/workflows/tidy.yml?query=branch%3Amaster)\n[![workflows/github-linux](https://github.com/dealii/dealii/actions/workflows/linux.yml/badge.svg?branch=master)](https://github.com/dealii/dealii/actions/workflows/linux.yml?query=branch%3Amaster)\n[![workflows/github-OSX](https://github.com/dealii/dealii/actions/workflows/osx.yml/badge.svg?branch=master)](https://github.com/dealii/dealii/actions/workflows/osx.yml?query=branch%3Amaster)\n[![workflows/github-windows](https://github.com/dealii/dealii/actions/workflows/windows.yml/badge.svg?branch=master)](https://github.com/dealii/dealii/actions/workflows/windows.yml?query=branch%3Amaster)\n\nWhat is deal.II?\n================\n\ndeal.II is a C++ program library targeted at the computational solution\nof partial differential equations using adaptive finite elements. It uses\nstate-of-the-art programming techniques to offer you a modern interface\nto the complex data structures and algorithms required.\n\nFor the impatient:\n------------------\n\nLet's say you've unpacked the .tar.gz file into a directory /path/to/dealii/sources.\nThen configure, compile, and install the deal.II library with:\n\n    $ mkdir build\n    $ cd build\n    $ cmake -DCMAKE_INSTALL_PREFIX=/path/where/dealii/should/be/installed/to /path/to/dealii/sources\n    $ make install    (alternatively $ make -j<N> install)\n    $ make test\n\nTo build from the repository, execute the following commands first:\n\n    $ git clone https://github.com/dealii/dealii\n    $ cd dealii\n\nThen continue as before.\n\nA detailed *ReadME* can be found at [./doc/readme.html](https://dealii.org/developer/readme.html),\n[./doc/users/cmake_user.html](https://dealii.org/developer/users/cmake_user.html),\nor at https://dealii.org/.\n\nGetting started:\n----------------\n\nThe tutorial steps are located under examples/ of the installation.\nInformation about the tutorial steps can be found at\n[./doc/doxygen/tutorial/index.html](https://dealii.org/developer/doxygen/deal.II/Tutorial.html)\nor at https://dealii.org/.\n\ndeal.II includes support for pretty-printing deal.II objects inside GDB.\nSee [`contrib/utilities/dotgdbinit.py`](contrib/utilities/dotgdbinit.py) or\nthe new documentation page (under 'information for users') for instructions\non how to set this up.\n\nLicense:\n--------\n\nPlease see the file [./LICENSE.md](LICENSE.md) for details\n\nFurther information:\n--------------------\n\nFor further information have a look at\n[./doc/index.html](https://dealii.org/developer/index.html) or at\nhttps://dealii.org.\n\nDocker Images:\n-------------\n\nDocker images based on the Ubuntu operating system are available on\n[Docker Hub](https://hub.docker.com/r/dealii/dealii). You can\nuse any of the available version\n([list of available tags](https://hub.docker.com/r/dealii/dealii/tags))\nby running, for example:\n\n    $ docker run --rm -t -i dealii/dealii:master-focal\n\nThe above command would drop you into an isolated environment, in which you\nwill find the latest version of deal.II (master development branch) installed\nunder `/usr/local`.\n",
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.94,
+    "signals_used": [
+      "active development (pushed_at 2026-08-07, not archived)",
+      "recent tagged release v9.7.1 with signed (.asc) source tarballs",
+      "extensive CI badges: Jenkins serial/MPI/OSX/GPU, GitHub Actions linux/osx/windows, regression and performance testers",
+      "clear CMake build/install instructions plus `make test`",
+      "official Docker images on Docker Hub for isolated installs",
+      "citation.cff present (research software, citable)",
+      "well-known, widely used open-source finite element library with extensive documentation and tutorials"
+    ],
+    "signals_you_wish_you_had": [
+      "explicit SPDX license identifier (shown as NOASSERTION; LICENSE.md referenced but not parsed)",
+      "star count / dependent-project count for popularity confirmation",
+      "list of required third-party dependencies (MPI, Trilinos, PETSc, p4est) and build resource/time requirements",
+      "package-manager availability (spack/conda/apt) to avoid long source builds",
+      "security advisory history"
+    ],
+    "reasoning": "deal.II is a mature, widely used C++ finite element library with strong evidence of active maintenance: a recent push, a tagged and GPG-signed release (v9.7.1, Sept 2025), and an unusually broad CI matrix spanning Linux, macOS, Windows, MPI, and GPU builds plus regression/performance testers. Installation is standard CMake with a built-in test suite, and official Docker images exist for reproducible, isolated deployment, which lowers risk in a shared research environment. A citation.cff indicates it is intended as citable research software. The only minor gaps are the unresolved license field (README points to LICENSE.md; the project is known to be LGPL-family) and the fact that a full source build can be heavy and dependency-rich, so using the release tarball, Docker image, or a Spack/conda package is advisable."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.94, \"signals_used\": [\"active development (pushed_at 2026-08-07, not archived)\", \"recent tagged release v9.7.1 with signed (.asc) source tarballs\", \"extensive CI badges: Jenkins serial/MPI/OSX/GPU, GitHub Actions linux/osx/windows, regression and performance testers\", \"clear CMake build/install instructions plus `make test`\", \"official Docker images on Docker Hub for isolated installs\", \"citation.cff present (research software, citable)\", \"well-known, widely used open-source finite element library with extensive documentation and tutorials\"], \"signals_you_wish_you_had\": [\"explicit SPDX license identifier (shown as NOASSERTION; LICENSE.md referenced but not parsed)\", \"star count / dependent-project count for popularity confirmation\", \"list of required third-party dependencies (MPI, Trilinos, PETSc, p4est) and build resource/time requirements\", \"package-manager availability (spack/conda/apt) to avoid long source builds\", \"security advisory history\"], \"reasoning\": \"deal.II is a mature, widely used C++ finite element library with strong evidence of active maintenance: a recent push, a tagged and GPG-signed release (v9.7.1, Sept 2025), and an unusually broad CI matrix spanning Linux, macOS, Windows, MPI, and GPU builds plus regression/performance testers. Installation is standard CMake with a built-in test suite, and official Docker images exist for reproducible, isolated deployment, which lowers risk in a shared research environment. A citation.cff indicates it is intended as citable research software. The only minor gaps are the unresolved license field (README points to LICENSE.md; the project is known to be LGPL-family) and the fact that a full source build can be heavy and dependency-rich, so using the release tarball, Docker image, or a Spack/conda package is advisable.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": false,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": true,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

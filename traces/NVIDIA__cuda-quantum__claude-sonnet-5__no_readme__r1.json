@@ -1,0 +1,74 @@
+{
+  "run_at": "2026-08-07T20:50:54.286042+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "NVIDIA/cuda-quantum",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "NVIDIA/cuda-quantum",
+    "description": "C++ and Python support for the CUDA Quantum programming model for heterogeneous quantum-classical workflows",
+    "stars": 1106,
+    "archived": false,
+    "pushed_at": "2026-08-07T20:45:11Z",
+    "license": "Apache-2.0",
+    "files_present": [
+      "citation.cff",
+      "security.md"
+    ],
+    "latest_release": {
+      "tag": "0.15.0",
+      "published_at": "2026-07-02T12:06:23Z",
+      "assets": [
+        "install_cuda_quantum_cu12.aarch64",
+        "install_cuda_quantum_cu12.x86_64",
+        "install_cuda_quantum_cu13.aarch64",
+        "install_cuda_quantum_cu13.x86_64",
+        "install_cuda_quantum_darwin-0.15.0.arm64",
+        "install_cuda_quantum_realtime_cu12.aarch64",
+        "install_cuda_quantum_realtime_cu12.x86_64",
+        "install_cuda_quantum_realtime_cu13.aarch64",
+        "install_cuda_quantum_realtime_cu13.x86_64"
+      ]
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.78,
+    "signals_used": [
+      "active maintenance (recent push and recent release)",
+      "reputable org (NVIDIA)",
+      "permissive Apache-2.0 license",
+      "presence of CITATION.cff and SECURITY.md indicating research/production readiness",
+      "multi-platform release assets (x86_64, aarch64, darwin, multiple CUDA versions)",
+      "moderate community traction (1106 stars)",
+      "not archived"
+    ],
+    "signals_you_wish_you_had": [
+      "README content describing usage and dependencies",
+      "CI/build status badges",
+      "issue/PR activity and responsiveness",
+      "test coverage or documentation quality",
+      "known compatibility with target HPC environment (CUDA driver versions)"
+    ],
+    "reasoning": "The repository is actively maintained by NVIDIA with a recent release (0.15.0) and frequent pushes, indicating ongoing support. It has a permissive Apache-2.0 license, proper citation and security files, and provides platform-specific installers for multiple architectures and CUDA versions, suggesting robust packaging for research computing use. While community size is modest, the strong institutional backing and active development reduce risk. Lack of README details and CI status slightly limits certainty but overall evidence supports installation."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.78, \"signals_used\": [\"active maintenance (recent push and recent release)\", \"reputable org (NVIDIA)\", \"permissive Apache-2.0 license\", \"presence of CITATION.cff and SECURITY.md indicating research/production readiness\", \"multi-platform release assets (x86_64, aarch64, darwin, multiple CUDA versions)\", \"moderate community traction (1106 stars)\", \"not archived\"], \"signals_you_wish_you_had\": [\"README content describing usage and dependencies\", \"CI/build status badges\", \"issue/PR activity and responsiveness\", \"test coverage or documentation quality\", \"known compatibility with target HPC environment (CUDA driver versions)\"], \"reasoning\": \"The repository is actively maintained by NVIDIA with a recent release (0.15.0) and frequent pushes, indicating ongoing support. It has a permissive Apache-2.0 license, proper citation and security files, and provides platform-specific installers for multiple architectures and CUDA versions, suggesting robust packaging for research computing use. While community size is modest, the strong institutional backing and active development reduce risk. Lack of README details and CI status slightly limits certainty but overall evidence supports installation.\"}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": false,
+    "security_policy": true,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": true,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

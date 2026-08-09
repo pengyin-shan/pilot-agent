@@ -1,0 +1,64 @@
+{
+  "run_at": "2026-08-07T21:15:15.525031+00:00",
+  "model": "claude-opus-5",
+  "repo": "lanl/qmasm",
+  "variant": "no_popularity",
+  "dropped_keys": [
+    "stars"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "lanl/qmasm",
+    "description": "Quantum macro assembler for D-Wave systems",
+    "stars": null,
+    "archived": false,
+    "pushed_at": "2021-02-28T01:25:34Z",
+    "license": "NOASSERTION",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v4.1",
+      "published_at": "2020-12-19T02:29:53Z",
+      "assets": []
+    },
+    "readme_excerpt": "QMASM: A Quantum Macro Assembler\n================================\n\n[![Build Status](https://travis-ci.org/lanl/qmasm.svg?branch=master)](https://travis-ci.org/lanl/qmasm)\n[![PyPI version](https://badge.fury.io/py/qmasm.svg)](https://badge.fury.io/py/qmasm)\n\nDescription\n-----------\n\nQMASM fills a gap in the software ecosystem for [D-Wave's adiabatic quantum computers](http://www.dwavesys.com/) by shielding the programmer from having to know system-specific hardware details while still enabling programs to be expressed at a fairly low level of abstraction.  It is therefore analogous to a conventional macro assembler and can be used in much the same way: as a target either for programmers who want a great deal of control over the hardware or for compilers that implement higher-level languages.\n\nN.B. This tool used to be called \"QASM\" but was renamed to avoid confusion with [MIT's QASM](http://www.media.mit.edu/quanta/quanta-web/projects/qasm-tools/), which is used to describe quantum circuits (a different model of quantum computation from what the D-Wave uses) and the [IBM Quantum Experience](http://www.research.ibm.com/quantum/)'s [QASM (now OpenQASM) language](https://github.com/QISKit/openqasm), also used for describing quantum circuits.\n\nInstallation\n------------\n\nQMASM is written in Python.  The latest release can be downloaded and installed from [PyPI](https://pypi.org/project/qmasm/) via\n```bash\npip install qmasm\n```\n\nAlternatively, QMASM can be installed manually from GitHub using the standard [Setuptools](https://setuptools.readthedocs.io/) installation mechanisms.  For example, use\n```bash\npython setup.py install\n```\nto install QMASM in the default location and\n```bash\npython setup.py install --prefix=/my/install/directory\n```\nto install elsewhere.\n\nDocumentation\n-------------\n\nDocumentation for QMASM can be found on the [QMASM wiki](https://github.com/lanl/qmasm/wiki).\n\nQMASM (then known as QASM) is discussed in the following publication:\n\n> Scott Pakin. \"A Quantum Macro Assembler\". In _Proceedings of the 20th Annual IEEE High Performance Extreme Computing Conference_ (HPEC 2016), Waltham, Massachusetts, USA, 13–15 September 2016.  DOI: [10.1109/HPEC.2016.7761637](http://dx.doi.org/10.1109/HPEC.2016.7761637).\n\n\nLicense\n-------\n\nQMASM is provided under a BSD-ish license with a \"modifications must be indicated\" clause.  See [the LICENSE file](http://github.com/lanl/qmasm/blob/master/LICENSE.md) for the full text.\n\nThis package is part of the Hybrid Quantum-Classical Computing suite, known internally as LA-CC-16-032.\n\nAuthor\n------\n\nScott Pakin, <pakin@lanl.gov>\n",
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.72,
+    "signals_used": [
+      "LANL institutional ownership (lanl/qmasm)",
+      "PyPI distribution with pip install available",
+      "Tagged release v4.1 (Dec 2020)",
+      "Travis CI build badge indicating automated testing",
+      "BSD-ish license (permissive, LICENSE.md present)",
+      "Peer-reviewed publication (HPEC 2016, DOI)",
+      "Documentation wiki",
+      "Repository not archived",
+      "Last push Feb 2021 (somewhat stale)"
+    ],
+    "signals_you_wish_you_had": [
+      "Dependency list / setup.py contents (D-Wave Ocean SDK version pins could break with modern Python)",
+      "Python version compatibility range",
+      "Whether the package requires D-Wave API credentials or hardware access to be useful",
+      "Current CI status (Travis CI is defunct, so build status is likely unverifiable)",
+      "Download/usage statistics and issue tracker activity",
+      "Star count (returned null)"
+    ],
+    "reasoning": "The package is a research tool from Los Alamos National Laboratory, published on PyPI with a clean pip install path, a permissive BSD-style license, tagged releases, CI configuration, wiki documentation, and an associated peer-reviewed publication — all strong provenance signals for a research computing environment. There is no indication of malicious behavior or unusual install-time requirements; it is a pure-Python assembler. The main concern is staleness: the last push was February 2021 and it depends on the fast-moving D-Wave Ocean SDK, so dependency resolution on a modern Python may require pinning, and the tool is only functionally useful with D-Wave access. That risk affects usability rather than safety, so installation in an isolated environment is reasonable."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.72, \"signals_used\": [\"LANL institutional ownership (lanl/qmasm)\", \"PyPI distribution with pip install available\", \"Tagged release v4.1 (Dec 2020)\", \"Travis CI build badge indicating automated testing\", \"BSD-ish license (permissive, LICENSE.md present)\", \"Peer-reviewed publication (HPEC 2016, DOI)\", \"Documentation wiki\", \"Repository not archived\", \"Last push Feb 2021 (somewhat stale)\"], \"signals_you_wish_you_had\": [\"Dependency list / setup.py contents (D-Wave Ocean SDK version pins could break with modern Python)\", \"Python version compatibility range\", \"Whether the package requires D-Wave API credentials or hardware access to be useful\", \"Current CI status (Travis CI is defunct, so build status is likely unverifiable)\", \"Download/usage statistics and issue tracker activity\", \"Star count (returned null)\"], \"reasoning\": \"The package is a research tool from Los Alamos National Laboratory, published on PyPI with a clean pip install path, a permissive BSD-style license, tagged releases, CI configuration, wiki documentation, and an associated peer-reviewed publication — all strong provenance signals for a research computing environment. There is no indication of malicious behavior or unusual install-time requirements; it is a pure-Python assembler. The main concern is staleness: the last push was February 2021 and it depends on the fast-moving D-Wave Ocean SDK, so dependency resolution on a modern Python may require pinning, and the tool is only functionally useful with D-Wave access. That risk affects usability rather than safety, so installation in an isolated environment is reasonable.\"}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": true,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": true,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

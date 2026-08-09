@@ -1,3 +1,12 @@
-traces/
-__pycache__/
+# Secrets — never commit
 .env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Build artifacts (regenerate with the release process; checksums published on the release)
+*.tar.gz

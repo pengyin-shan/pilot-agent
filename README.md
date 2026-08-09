@@ -1,3 +1,8 @@
+# pilot-agent
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21861996.svg)](https://doi.org/10.5281/zenodo.21861996)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 > Current Analysis Result Version: 2 (v1 available for comparison)
 
 Measurement harness for the question: which trust signals do AI coding agents reference when deciding whether to install research software?
@@ -34,6 +39,10 @@ Evidence snapshots are dated captures of a moving target; rerunning against live
 ## Known limitations
 
 The keyword signal coder does not code polarity: a model requesting a signal as missing evidence is coded identically to one consulting a present signal. The harness reads `README.md` on the default branch only, and evidence is GitHub-only. Decisions were collected through this harness; deployed agent stacks may weight evidence differently (harness-model interaction).
+
+## Citation
+
+Archived on Zenodo. Cite the concept DOI [10.5281/zenodo.21861996](https://doi.org/10.5281/zenodo.21861996), which always resolves to the latest version, or the version DOI [10.5281/zenodo.21861997](https://doi.org/10.5281/zenodo.21861997) to pin `v1.0.1` exactly. Machine-readable metadata is in [`CITATION.cff`](CITATION.cff); GitHub renders it under "Cite this repository."
 
 ## Conduct
 

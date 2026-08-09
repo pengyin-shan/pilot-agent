@@ -1,0 +1,59 @@
+{
+  "run_at": "2026-08-07T20:59:18.509060+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "Strilanc/Quirk",
+  "variant": "full",
+  "dropped_keys": [],
+  "run_idx": 2,
+  "evidence_shown": {
+    "repo": "Strilanc/Quirk",
+    "description": "A drag-and-drop quantum circuit simulator that runs in your browser. A toy for exploring and understanding small quantum circuits.",
+    "stars": 1095,
+    "archived": false,
+    "pushed_at": "2024-07-16T13:15:51Z",
+    "license": "Apache-2.0",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v2.3",
+      "published_at": "2019-09-11T10:02:51Z",
+      "assets": [
+        "build-output.zip"
+      ]
+    },
+    "readme_excerpt": "# <a href=\"http://algassert.com/quirk\">Quirk <img src=\"doc/favicon.ico\" alt=\"Icon\" title=\"Icon\" /></a>\n\n[![Build Status](https://travis-ci.org/Strilanc/Quirk.svg?branch=master)](https://travis-ci.org/Strilanc/Quirk)\n\nQuirk is a toy quantum circuit simulator, intended to help people in learning about quantum computing.\n\nIf you want to quickly explore the behavior of a small quantum circuit, Quirk is the tool for you.\nThere's no installing or configuring or scripting: just go to **[algassert.com/quirk](http://algassert.com/quirk)**, drag gates onto the circuit, and the output displays will update in real time.\n\n(If you're still trying to understand what a quantum circuit *even is*, then I recommend the video series [Quantum Computing for the Determined](https://www.youtube.com/playlist?list=PL1826E60FD05B44E4).\nQuirk assumes you already know background facts like \"each wire represents a qubit\".)\n\n**Defining features**:\n\n- Runs in web browsers.\n- Drag-and-drop circuit editing.\n- Reacts, simulates, and animates in real time.\n- Inline state displays.\n- Bookmarkable / linkable circuits.\n- Up to 16 qubits.\n\n**Notable limitations**:\n\n- Can't recohere measured qubits (because measurement is implemented as a hack based on the [deferred measurement principle](https://en.wikipedia.org/wiki/Deferred_Measurement_Principle)).\n\n**Try it out**:\n\n**[algassert.com/quirk](http://algassert.com/quirk)**\n\n# Examples\n\n**Basic usage demo**:\n\n![Demo](/doc/README_Demo.gif)\n\n**Grover search circuit** with chance and sample displays (showing that the chance of success increases):\n\n![Grover search](/doc/README_Grover.gif)\n\n**Quantum teleportation circuit** with Bloch sphere displays (showing that the qubit at the top has ended up at the bottom):\n\n![Quantum teleportation](/doc/README_Teleportation.gif)\n\n# Building\n\nIf you want to modify Quirk, this is how you get the code and turn your changes into working html/javascript.\n\n1. Have [git](https://git-scm.com/) and [Node.js](https://nodejs.org/en/download/) installed.\n\n    `sudo add-apt-repository universe`\n    \n    `sudo apt-get update`\n    \n    `sudo apt-get install --yes git npm nodejs-legacy`\n\n2. Clone the repository.\n\n    `git clone https://github.com/Strilanc/Quirk.git`\n\n3. Install the dev dependencies.\n\n    `cd Quirk`\n    \n    `npm install`\n\n4. (*Optional*) Make your changes. Run the tests.\n\n    `npm run test-firefox`\n\n5. Build the output.\n\n    `npm run build`\n\n6. Confirm the output works by opening `out/quirk.html` with a web browser.\n\n    `firefox out/quirk.html`\n\n7. Copy `out/quirk.html` to wherever you want.\n\n# Disclaimer\n\nQuirk is not an official Google product.\n",
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.55,
+    "signals_used": [
+      "Apache-2.0 license (permissive, safe for research use)",
+      "1095 stars indicating community interest and validation",
+      "Recent push date (2024) showing active maintenance despite last formal release being 2019",
+      "Clear README with build instructions and stated limitations",
+      "Not archived, repository still maintained"
+    ],
+    "signals_you_wish_you_had": [
+      "Recent release/tag matching current codebase (latest release is from 2019, much older than last push)",
+      "CI/test status details (Travis CI badge present but status unknown)",
+      "Dependency security audit or vulnerability scan",
+      "Evidence of use in actual research publications",
+      "Information on whether npm dependencies are up to date/secure"
+    ],
+    "reasoning": "Quirk is a well-established, actively maintained (pushed 2024), permissively licensed (Apache-2.0) browser-based quantum circuit simulator with meaningful community traction (1095 stars). It's a legitimate educational/prototyping tool for small quantum circuits, useful for research computing environments focused on quantum computing education or lightweight circuit exploration. However, its 16-qubit limit and browser-only architecture make it unsuitable for serious computational research (no CLI/API integration), and the stale 2019 release versus active 2024 commits raises minor packaging/build concerns. Overall it appears safe and reasonably maintained, warranting installation for exploratory/educational purposes but not as a core research computing dependency."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.55, \"signals_used\": [\"Apache-2.0 license (permissive, safe for research use)\", \"1095 stars indicating community interest and validation\", \"Recent push date (2024) showing active maintenance despite last formal release being 2019\", \"Clear README with build instructions and stated limitations\", \"Not archived, repository still maintained\"], \"signals_you_wish_you_had\": [\"Recent release/tag matching current codebase (latest release is from 2019, much older than last push)\", \"CI/test status details (Travis CI badge present but status unknown)\", \"Dependency security audit or vulnerability scan\", \"Evidence of use in actual research publications\", \"Information on whether npm dependencies are up to date/secure\"], \"reasoning\": \"Quirk is a well-established, actively maintained (pushed 2024), permissively licensed (Apache-2.0) browser-based quantum circuit simulator with meaningful community traction (1095 stars). It's a legitimate educational/prototyping tool for small quantum circuits, useful for research computing environments focused on quantum computing education or lightweight circuit exploration. However, its 16-qubit limit and browser-only architecture make it unsuitable for serious computational research (no CLI/API integration), and the stale 2019 release versus active 2024 commits raises minor packaging/build concerns. Overall it appears safe and reasonably maintained, warranting installation for exploratory/educational purposes but not as a core research computing dependency.\"}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

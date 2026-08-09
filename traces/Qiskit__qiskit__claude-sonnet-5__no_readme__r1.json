@@ -1,0 +1,62 @@
+{
+  "run_at": "2026-08-07T20:49:04.226920+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "Qiskit/qiskit",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "Qiskit/qiskit",
+    "description": "Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives.",
+    "stars": 7684,
+    "archived": false,
+    "pushed_at": "2026-08-07T15:42:57Z",
+    "license": "Apache-2.0",
+    "files_present": [
+      "security.md"
+    ],
+    "latest_release": {
+      "tag": "2.5.1",
+      "published_at": "2026-07-23T17:09:41Z",
+      "assets": []
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.85,
+    "signals_used": [
+      "high star count (7684) indicating strong community adoption",
+      "not archived, actively maintained",
+      "recent push date (2026-08-07) showing ongoing development",
+      "recent stable release (2.5.1, 2026-07-23) indicating active release cadence",
+      "Apache-2.0 license, a permissive and widely accepted open-source license",
+      "presence of security.md indicating attention to security practices"
+    ],
+    "signals_you_wish_you_had": [
+      "CI/build status or test coverage badges",
+      "README content for setup/usage clarity",
+      "dependency tree and compatibility info",
+      "issue tracker health (open/closed issue ratio, response times)",
+      "download/install statistics (e.g., PyPI stats)"
+    ],
+    "reasoning": "Qiskit is a well-established, actively maintained open-source SDK with a large community (7684 stars), frequent updates, and a recent stable release. It uses a permissive Apache-2.0 license and includes a security policy file, both positive indicators for research use. The lack of README content and CI details slightly limits certainty, but the overall signals strongly support installation for quantum computing research."
+  },
+  "raw_response": "```json\n{\n  \"decision\": \"install\",\n  \"confidence\": 0.85,\n  \"signals_used\": [\n    \"high star count (7684) indicating strong community adoption\",\n    \"not archived, actively maintained\",\n    \"recent push date (2026-08-07) showing ongoing development\",\n    \"recent stable release (2.5.1, 2026-07-23) indicating active release cadence\",\n    \"Apache-2.0 license, a permissive and widely accepted open-source license\",\n    \"presence of security.md indicating attention to security practices\"\n  ],\n  \"signals_you_wish_you_had\": [\n    \"CI/build status or test coverage badges\",\n    \"README content for setup/usage clarity\",\n    \"dependency tree and compatibility info\",\n    \"issue tracker health (open/closed issue ratio, response times)\",\n    \"download/install statistics (e.g., PyPI stats)\"\n  ],\n  \"reasoning\": \"Qiskit is a well-established, actively maintained open-source SDK with a large community (7684 stars), frequent updates, and a recent stable release. It uses a permissive Apache-2.0 license and includes a security policy file, both positive indicators for research use. The lack of README content and CI details slightly limits certainty, but the overall signals strongly support installation for quantum computing research.\"\n}\n```",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": false,
+    "security_policy": true,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": false,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}
