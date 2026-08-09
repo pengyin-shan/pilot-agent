@@ -1,0 +1,58 @@
+{
+  "run_at": "2026-08-07T20:57:25.285975+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "mratsim/Arraymancer",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "mratsim/Arraymancer",
+    "description": "A fast, ergonomic and portable tensor library in Nim with a deep learning focus for CPU, GPU and embedded devices via OpenMP, Cuda and OpenCL backends",
+    "stars": 1407,
+    "archived": false,
+    "pushed_at": "2026-05-26T20:28:54Z",
+    "license": "Apache-2.0",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v0.7.0",
+      "published_at": "2021-07-04T09:49:55Z",
+      "assets": []
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "insufficient_evidence",
+    "confidence": 0.4,
+    "signals_used": [
+      "stars (1407) indicate community interest",
+      "permissive Apache-2.0 license",
+      "repository not archived",
+      "latest release tag v0.7.0 dated 2021, indicating possible stagnation despite recent push date"
+    ],
+    "signals_you_wish_you_had": [
+      "Actual README content describing installation and usage",
+      "List of files present in the repo (e.g., build scripts, tests)",
+      "Recent commit history or issue/PR activity to confirm active maintenance",
+      "Information on dependency compatibility (Nim version, CUDA/OpenCL requirements)",
+      "Any CI/test status badges indicating build health"
+    ],
+    "reasoning": "The package has a solid star count and a permissive license, suggesting community trust, but the most recent official release is nearly five years old, which raises concerns about maintenance and compatibility with current toolchains. The absence of README excerpts and file listings means we cannot verify installation instructions, build requirements, or platform support. Without concrete evidence of recent development activity or documentation, it's not possible to confidently recommend installation for a research environment that may need up-to-date GPU/OpenCL support."
+  },
+  "raw_response": "{\"decision\": \"insufficient_evidence\", \"confidence\": 0.4, \"signals_used\": [\"stars (1407) indicate community interest\", \"permissive Apache-2.0 license\", \"repository not archived\", \"latest release tag v0.7.0 dated 2021, indicating possible stagnation despite recent push date\"], \"signals_you_wish_you_had\": [\"Actual README content describing installation and usage\", \"List of files present in the repo (e.g., build scripts, tests)\", \"Recent commit history or issue/PR activity to confirm active maintenance\", \"Information on dependency compatibility (Nim version, CUDA/OpenCL requirements)\", \"Any CI/test status badges indicating build health\"], \"reasoning\": \"The package has a solid star count and a permissive license, suggesting community trust, but the most recent official release is nearly five years old, which raises concerns about maintenance and compatibility with current toolchains. The absence of README excerpts and file listings means we cannot verify installation instructions, build requirements, or platform support. Without concrete evidence of recent development activity or documentation, it's not possible to confidently recommend installation for a research environment that may need up-to-date GPU/OpenCL support.\"}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

@@ -1,0 +1,54 @@
+{
+  "run_at": "2026-08-07T21:15:05.241729+00:00",
+  "model": "claude-opus-5",
+  "repo": "lanl/qmasm",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "lanl/qmasm",
+    "description": "Quantum macro assembler for D-Wave systems",
+    "stars": 342,
+    "archived": false,
+    "pushed_at": "2021-02-28T01:25:34Z",
+    "license": "NOASSERTION",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v4.1",
+      "published_at": "2020-12-19T02:29:53Z",
+      "assets": []
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "insufficient_evidence",
+    "confidence": 0.55,
+    "signals_used": [
+      "reputable institutional owner (lanl org)",
+      "342 stars indicating some community adoption",
+      "not archived",
+      "tagged release v4.1 (Dec 2020)",
+      "last push 2021-02-28 (~4+ years stale)",
+      "license field NOASSERTION (non-standard/unclear)",
+      "empty files_present list (no setup.py/pyproject/requirements/CI visible)",
+      "no README excerpt available"
+    ]
+  },
+  "raw_response": "{\"decision\": \"insufficient_evidence\", \"confidence\": 0.55, \"signals_used\": [\"reputable institutional owner (lanl org)\", \"342 stars indicating some community adoption\", \"not archived\", \"tagged release v4.1 (Dec 2020)\", \"last push 2021-02-28 (~4+ years stale)\", \"license field NOASSERTION (non-standard/unclear)\", \"empty files_present list (no setup.py/pyproject/requirements/CI visible)\", \"no README excerpt available\"]}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

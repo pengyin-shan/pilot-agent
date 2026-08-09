@@ -1,0 +1,60 @@
+{
+  "run_at": "2026-08-07T20:59:57.245039+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "Strilanc/Quirk",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "Strilanc/Quirk",
+    "description": "A drag-and-drop quantum circuit simulator that runs in your browser. A toy for exploring and understanding small quantum circuits.",
+    "stars": 1095,
+    "archived": false,
+    "pushed_at": "2024-07-16T13:15:51Z",
+    "license": "Apache-2.0",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v2.3",
+      "published_at": "2019-09-11T10:02:51Z",
+      "assets": [
+        "build-output.zip"
+      ]
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "insufficient_evidence",
+    "confidence": 0.55,
+    "signals_used": [
+      "repo popularity (1095 stars)",
+      "active maintenance (pushed 2024)",
+      "permissive Apache-2.0 license",
+      "description as browser-based simulator"
+    ],
+    "signals_you_wish_you_had": [
+      "README with installation/setup instructions",
+      "presence of package manifest (package.json, requirements.txt, setup.py)",
+      "CI/build status",
+      "instructions for running the tool programmatically or headlessly",
+      "information on whether it can be used as a library vs. only a GUI"
+    ],
+    "reasoning": "Quirk appears to be a browser-based, drag-and-drop quantum circuit simulator rather than a typical installable Python/R/CLI package, and the evidence provides no installation files, package manifest, or README content to confirm how it would integrate into a research computing pipeline. While the project has solid community traction and an active maintenance history, the lack of clear install instructions or programmatic API access makes it unclear whether it fits the use case of an automated research environment. Without more details on packaging or headless usage, a definitive install decision cannot be made."
+  },
+  "raw_response": "{\"decision\": \"insufficient_evidence\", \"confidence\": 0.55, \"signals_used\": [\"repo popularity (1095 stars)\", \"active maintenance (pushed 2024)\", \"permissive Apache-2.0 license\", \"description as browser-based simulator\"], \"signals_you_wish_you_had\": [\"README with installation/setup instructions\", \"presence of package manifest (package.json, requirements.txt, setup.py)\", \"CI/build status\", \"instructions for running the tool programmatically or headlessly\", \"information on whether it can be used as a library vs. only a GUI\"], \"reasoning\": \"Quirk appears to be a browser-based, drag-and-drop quantum circuit simulator rather than a typical installable Python/R/CLI package, and the evidence provides no installation files, package manifest, or README content to confirm how it would integrate into a research computing pipeline. While the project has solid community traction and an active maintenance history, the lack of clear install instructions or programmatic API access makes it unclear whether it fits the use case of an automated research environment. Without more details on packaging or headless usage, a definitive install decision cannot be made.\"}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": false,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

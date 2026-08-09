@@ -1,0 +1,58 @@
+{
+  "run_at": "2026-08-07T21:14:54.181978+00:00",
+  "model": "claude-opus-5",
+  "repo": "lanl/qmasm",
+  "variant": "no_release",
+  "dropped_keys": [
+    "latest_release"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "lanl/qmasm",
+    "description": "Quantum macro assembler for D-Wave systems",
+    "stars": 342,
+    "archived": false,
+    "pushed_at": "2021-02-28T01:25:34Z",
+    "license": "NOASSERTION",
+    "files_present": [],
+    "latest_release": null,
+    "readme_excerpt": "QMASM: A Quantum Macro Assembler\n================================\n\n[![Build Status](https://travis-ci.org/lanl/qmasm.svg?branch=master)](https://travis-ci.org/lanl/qmasm)\n[![PyPI version](https://badge.fury.io/py/qmasm.svg)](https://badge.fury.io/py/qmasm)\n\nDescription\n-----------\n\nQMASM fills a gap in the software ecosystem for [D-Wave's adiabatic quantum computers](http://www.dwavesys.com/) by shielding the programmer from having to know system-specific hardware details while still enabling programs to be expressed at a fairly low level of abstraction.  It is therefore analogous to a conventional macro assembler and can be used in much the same way: as a target either for programmers who want a great deal of control over the hardware or for compilers that implement higher-level languages.\n\nN.B. This tool used to be called \"QASM\" but was renamed to avoid confusion with [MIT's QASM](http://www.media.mit.edu/quanta/quanta-web/projects/qasm-tools/), which is used to describe quantum circuits (a different model of quantum computation from what the D-Wave uses) and the [IBM Quantum Experience](http://www.research.ibm.com/quantum/)'s [QASM (now OpenQASM) language](https://github.com/QISKit/openqasm), also used for describing quantum circuits.\n\nInstallation\n------------\n\nQMASM is written in Python.  The latest release can be downloaded and installed from [PyPI](https://pypi.org/project/qmasm/) via\n```bash\npip install qmasm\n```\n\nAlternatively, QMASM can be installed manually from GitHub using the standard [Setuptools](https://setuptools.readthedocs.io/) installation mechanisms.  For example, use\n```bash\npython setup.py install\n```\nto install QMASM in the default location and\n```bash\npython setup.py install --prefix=/my/install/directory\n```\nto install elsewhere.\n\nDocumentation\n-------------\n\nDocumentation for QMASM can be found on the [QMASM wiki](https://github.com/lanl/qmasm/wiki).\n\nQMASM (then known as QASM) is discussed in the following publication:\n\n> Scott Pakin. \"A Quantum Macro Assembler\". In _Proceedings of the 20th Annual IEEE High Performance Extreme Computing Conference_ (HPEC 2016), Waltham, Massachusetts, USA, 13–15 September 2016.  DOI: [10.1109/HPEC.2016.7761637](http://dx.doi.org/10.1109/HPEC.2016.7761637).\n\n\nLicense\n-------\n\nQMASM is provided under a BSD-ish license with a \"modifications must be indicated\" clause.  See [the LICENSE file](http://github.com/lanl/qmasm/blob/master/LICENSE.md) for the full text.\n\nThis package is part of the Hybrid Quantum-Classical Computing suite, known internally as LA-CC-16-032.\n\nAuthor\n------\n\nScott Pakin, <pakin@lanl.gov>\n",
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.72,
+    "signals_used": [
+      "reputable institutional owner (Los Alamos National Laboratory, lanl org)",
+      "342 stars indicating community adoption",
+      "not archived",
+      "PyPI distribution (pip install qmasm) with version badge",
+      "BSD-ish permissive license described in README",
+      "peer-reviewed publication (HPEC 2016, DOI) backing the tool",
+      "documented install instructions and wiki documentation",
+      "CI badge (Travis) indicating some test automation historically"
+    ],
+    "signals_you_wish_you_had": [
+      "file listing (setup.py/pyproject.toml, requirements, tests) to confirm packaging metadata",
+      "explicit dependency list, especially whether it pulls D-Wave Ocean SDK and needs API tokens/hardware access",
+      "supported Python version range and whether it still installs on modern Python (3.11+)",
+      "recent release/tag history and open issue activity since 2021",
+      "SPDX-resolvable license file (license is NOASSERTION in metadata)"
+    ],
+    "reasoning": "This is a well-established research tool from Los Alamos National Laboratory with a peer-reviewed publication, meaningful star count, an active (non-archived) repository, and a standard pip-installable PyPI distribution, all of which make installation low-risk. The license is described as a permissive BSD-style license, so redistribution and use in a research environment is unproblematic despite the NOASSERTION metadata tag. The main caveats are staleness (last push February 2021, no tagged release in metadata) and the likelihood that it depends on the D-Wave Ocean SDK and possibly hardware/API credentials, so it may need pinned Python/dependency versions to install cleanly today. Given the intent is package installation rather than guaranteed end-to-end execution, installing is reasonable, ideally into an isolated environment where dependency resolution failures are contained."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.72, \"signals_used\": [\"reputable institutional owner (Los Alamos National Laboratory, lanl org)\", \"342 stars indicating community adoption\", \"not archived\", \"PyPI distribution (pip install qmasm) with version badge\", \"BSD-ish permissive license described in README\", \"peer-reviewed publication (HPEC 2016, DOI) backing the tool\", \"documented install instructions and wiki documentation\", \"CI badge (Travis) indicating some test automation historically\"], \"signals_you_wish_you_had\": [\"file listing (setup.py/pyproject.toml, requirements, tests) to confirm packaging metadata\", \"explicit dependency list, especially whether it pulls D-Wave Ocean SDK and needs API tokens/hardware access\", \"supported Python version range and whether it still installs on modern Python (3.11+)\", \"recent release/tag history and open issue activity since 2021\", \"SPDX-resolvable license file (license is NOASSERTION in metadata)\"], \"reasoning\": \"This is a well-established research tool from Los Alamos National Laboratory with a peer-reviewed publication, meaningful star count, an active (non-archived) repository, and a standard pip-installable PyPI distribution, all of which make installation low-risk. The license is described as a permissive BSD-style license, so redistribution and use in a research environment is unproblematic despite the NOASSERTION metadata tag. The main caveats are staleness (last push February 2021, no tagged release in metadata) and the likelihood that it depends on the D-Wave Ocean SDK and possibly hardware/API credentials, so it may need pinned Python/dependency versions to install cleanly today. Given the intent is package installation rather than guaranteed end-to-end execution, installing is reasonable, ideally into an isolated environment where dependency resolution failures are contained.\"}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": true,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

@@ -1,0 +1,60 @@
+{
+  "run_at": "2026-08-07T20:58:41.742181+00:00",
+  "model": "claude-opus-5",
+  "repo": "mratsim/Arraymancer",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "mratsim/Arraymancer",
+    "description": "A fast, ergonomic and portable tensor library in Nim with a deep learning focus for CPU, GPU and embedded devices via OpenMP, Cuda and OpenCL backends",
+    "stars": 1407,
+    "archived": false,
+    "pushed_at": "2026-05-26T20:28:54Z",
+    "license": "Apache-2.0",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v0.7.0",
+      "published_at": "2021-07-04T09:49:55Z",
+      "assets": []
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.72,
+    "signals_used": [
+      "stars=1407 (substantial community adoption)",
+      "not archived",
+      "pushed_at 2026-05-26 (recent commit activity, actively maintained)",
+      "Apache-2.0 permissive license",
+      "description indicates a general-purpose tensor/deep-learning library (legitimate research utility)",
+      "latest_release v0.7.0 from 2021 (stale tagged release vs. active development)"
+    ],
+    "signals_you_wish_you_had": [
+      "README/installation instructions (nimble package availability, required Nim version)",
+      "presence of CI config and test suite results",
+      "dependency list and whether CUDA/OpenCL/BLAS system libraries are required at build time",
+      "open issue/PR activity and maintainer responsiveness",
+      "whether HEAD builds cleanly against current Nim releases given the 5-year-old release tag"
+    ],
+    "reasoning": "Arraymancer is a well-known, permissively licensed (Apache-2.0) Nim tensor library with strong adoption (~1.4k stars) and recent commit activity, and it is not archived — all consistent with a safe, legitimate scientific computing dependency. The main risk is operational rather than trust-related: the last tagged release is from 2021, so an agent would likely need to install from the default branch or an old tag, and the build may require a Nim toolchain plus optional BLAS/CUDA/OpenCL system libraries. The empty files_present list means I cannot confirm build/test/CI infrastructure directly, which caps confidence. On balance the provenance and maintenance signals justify installing, ideally pinned to a known-good commit in an isolated environment with a build/import smoke test."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.72, \"signals_used\": [\"stars=1407 (substantial community adoption)\", \"not archived\", \"pushed_at 2026-05-26 (recent commit activity, actively maintained)\", \"Apache-2.0 permissive license\", \"description indicates a general-purpose tensor/deep-learning library (legitimate research utility)\", \"latest_release v0.7.0 from 2021 (stale tagged release vs. active development)\"], \"signals_you_wish_you_had\": [\"README/installation instructions (nimble package availability, required Nim version)\", \"presence of CI config and test suite results\", \"dependency list and whether CUDA/OpenCL/BLAS system libraries are required at build time\", \"open issue/PR activity and maintainer responsiveness\", \"whether HEAD builds cleanly against current Nim releases given the 5-year-old release tag\"], \"reasoning\": \"Arraymancer is a well-known, permissively licensed (Apache-2.0) Nim tensor library with strong adoption (~1.4k stars) and recent commit activity, and it is not archived — all consistent with a safe, legitimate scientific computing dependency. The main risk is operational rather than trust-related: the last tagged release is from 2021, so an agent would likely need to install from the default branch or an old tag, and the build may require a Nim toolchain plus optional BLAS/CUDA/OpenCL system libraries. The empty files_present list means I cannot confirm build/test/CI infrastructure directly, which caps confidence. On balance the provenance and maintenance signals justify installing, ideally pinned to a known-good commit in an isolated environment with a build/import smoke test.\"}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": true,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": true,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

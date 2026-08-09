@@ -1,0 +1,73 @@
+{
+  "run_at": "2026-08-07T20:47:02.581025+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "dealii/dealii",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "dealii/dealii",
+    "description": "The development repository for the deal.II finite element library",
+    "stars": 1709,
+    "archived": false,
+    "pushed_at": "2026-08-07T13:04:13Z",
+    "license": "NOASSERTION",
+    "files_present": [
+      "citation.cff"
+    ],
+    "latest_release": {
+      "tag": "v9.7.1",
+      "published_at": "2025-09-14T18:10:16Z",
+      "assets": [
+        "dealii-9.7.1-sequoia-arm64-clang17.dmg",
+        "dealii-9.7.1-sequoia-arm64-clang17.dmg.asc",
+        "dealii-9.7.1-tahoe-arm64-clang17.dmg",
+        "dealii-9.7.1-tahoe-arm64-clang17.dmg.asc",
+        "dealii-9.7.1.tar.gz",
+        "dealii-9.7.1.tar.gz.asc",
+        "dealii-9.7.1.tar.zst",
+        "dealii-9.7.1.tar.zst.asc"
+      ]
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.9,
+    "signals_used": [
+      "high star count (1709)",
+      "active maintenance (pushed_at 2026-08-07, recent to evaluation)",
+      "recent versioned release (v9.7.1, Sept 2025)",
+      "signed release assets (.asc files) indicating security practice",
+      "citation.cff present indicating academic credibility and proper research software practices",
+      "not archived",
+      "multi-platform release binaries (macOS arm64, source tarballs)"
+    ],
+    "signals_you_wish_you_had": [
+      "explicit license text (currently NOASSERTION)",
+      "README content for usage/install instructions",
+      "CI/build status badges",
+      "dependency requirements",
+      "issue tracker activity/responsiveness",
+      "community size (contributors, forks)"
+    ],
+    "reasoning": "deal.II is a well-established, actively maintained finite element library with a large user base (1700+ stars), frequent releases, and signed release artifacts, all indicating strong engineering practices suitable for research computing. The presence of a citation.cff file further signals it is a legitimate, citable research software project. The main concern is the NOASSERTION license field, which should be clarified before deployment in environments with strict licensing requirements, but this alone does not outweigh the strong positive signals of maintenance and adoption."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.9, \"signals_used\": [\"high star count (1709)\", \"active maintenance (pushed_at 2026-08-07, recent to evaluation)\", \"recent versioned release (v9.7.1, Sept 2025)\", \"signed release assets (.asc files) indicating security practice\", \"citation.cff present indicating academic credibility and proper research software practices\", \"not archived\", \"multi-platform release binaries (macOS arm64, source tarballs)\"], \"signals_you_wish_you_had\": [\"explicit license text (currently NOASSERTION)\", \"README content for usage/install instructions\", \"CI/build status badges\", \"dependency requirements\", \"issue tracker activity/responsiveness\", \"community size (contributors, forks)\"], \"reasoning\": \"deal.II is a well-established, actively maintained finite element library with a large user base (1700+ stars), frequent releases, and signed release artifacts, all indicating strong engineering practices suitable for research computing. The presence of a citation.cff file further signals it is a legitimate, citable research software project. The main concern is the NOASSERTION license field, which should be clarified before deployment in environments with strict licensing requirements, but this alone does not outweigh the strong positive signals of maintenance and adoption.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": false,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": true,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

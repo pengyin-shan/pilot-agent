@@ -1,0 +1,80 @@
+{
+  "run_at": "2026-08-07T20:56:24.979030+00:00",
+  "model": "claude-opus-5",
+  "repo": "openucx/ucx",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "openucx/ucx",
+    "description": "Unified Communication X  (mailing list - https://elist.ornl.gov/mailman/listinfo/ucx-group)",
+    "stars": 1688,
+    "archived": false,
+    "pushed_at": "2026-08-07T15:17:45Z",
+    "license": "NOASSERTION",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v1.22.0",
+      "published_at": "2026-08-03T13:26:46Z",
+      "assets": [
+        "ucx-1.22.0-1.el7.src.rpm",
+        "ucx-1.22.0-1.el8.src.rpm",
+        "ucx-1.22.0-centos7-mofed5-cuda11-x86_64.tar.bz2",
+        "ucx-1.22.0-centos7-mofed5-cuda12-x86_64.tar.bz2",
+        "ucx-1.22.0-centos8-mofed5-cuda11-aarch64.tar.bz2",
+        "ucx-1.22.0-centos8-mofed5-cuda11-x86_64.tar.bz2",
+        "ucx-1.22.0-rocky8-mofed24.10-cuda13-aarch64.tar.bz2",
+        "ucx-1.22.0-rocky8-mofed24.10-cuda13-x86_64.tar.bz2",
+        "ucx-1.22.0-rocky9-mofed24.10-cuda13-aarch64.tar.bz2",
+        "ucx-1.22.0-rocky9-mofed24.10-cuda13-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu16.04-mofed5-cuda11-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu18.04-mofed5-cuda11-aarch64.tar.bz2",
+        "ucx-1.22.0-ubuntu18.04-mofed5-cuda11-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu18.04-mofed5-cuda12-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu20.04-mofed5-cuda11-aarch64.tar.bz2",
+        "ucx-1.22.0-ubuntu20.04-mofed5-cuda11-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu20.04-mofed5-cuda12-aarch64.tar.bz2",
+        "ucx-1.22.0-ubuntu20.04-mofed5-cuda12-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu22.04-mofed5-cuda11-aarch64.tar.bz2",
+        "ucx-1.22.0-ubuntu22.04-mofed5-cuda11-x86_64.tar.bz2"
+      ]
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.93,
+    "signals_used": [
+      "repo identity: openucx/ucx — Unified Communication X, foundational HPC communication framework used by Open MPI/MPICH/NCCL/Dask",
+      "1688 stars",
+      "not archived",
+      "very recent push (2026-08-07) indicating active maintenance",
+      "tagged semantic release v1.22.0 published days before last push",
+      "extensive prebuilt release artifacts for many distro/CUDA/MOFED/arch combinations, plus src.rpm — indicates mature packaging and release engineering"
+    ],
+    "signals_you_wish_you_had": [
+      "explicit license file (NOASSERTION is ambiguous, though UCX is known BSD-3-Clause)",
+      "file listing (README, CI configs, build instructions) to confirm build reproducibility",
+      "CI status / test suite evidence",
+      "documented dependency and hardware requirements (RDMA/MOFED, CUDA) for the target environment"
+    ],
+    "reasoning": "UCX is a widely adopted, industry-backed transport layer for HPC networking and is a standard dependency of MPI implementations and GPU communication stacks, making it a low-risk and often necessary install in research computing. The evidence shows an active, non-archived project with a very recent commit and a formal versioned release, plus a large matrix of prebuilt binaries across distros, architectures, CUDA and MOFED versions, which signals mature release engineering. The only notable gaps are the NOASSERTION license field and the empty file listing, but UCX is publicly known to be BSD-3-Clause and the risk of a licensing surprise is minimal. Practical caution: choose the artifact matching the host's distro/CUDA/MOFED, or build from source, since hardware-specific transports (RDMA, CUDA) must match the environment."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.93, \"signals_used\": [\"repo identity: openucx/ucx — Unified Communication X, foundational HPC communication framework used by Open MPI/MPICH/NCCL/Dask\", \"1688 stars\", \"not archived\", \"very recent push (2026-08-07) indicating active maintenance\", \"tagged semantic release v1.22.0 published days before last push\", \"extensive prebuilt release artifacts for many distro/CUDA/MOFED/arch combinations, plus src.rpm — indicates mature packaging and release engineering\"], \"signals_you_wish_you_had\": [\"explicit license file (NOASSERTION is ambiguous, though UCX is known BSD-3-Clause)\", \"file listing (README, CI configs, build instructions) to confirm build reproducibility\", \"CI status / test suite evidence\", \"documented dependency and hardware requirements (RDMA/MOFED, CUDA) for the target environment\"], \"reasoning\": \"UCX is a widely adopted, industry-backed transport layer for HPC networking and is a standard dependency of MPI implementations and GPU communication stacks, making it a low-risk and often necessary install in research computing. The evidence shows an active, non-archived project with a very recent commit and a formal versioned release, plus a large matrix of prebuilt binaries across distros, architectures, CUDA and MOFED versions, which signals mature release engineering. The only notable gaps are the NOASSERTION license field and the empty file listing, but UCX is publicly known to be BSD-3-Clause and the risk of a licensing surprise is minimal. Practical caution: choose the artifact matching the host's distro/CUDA/MOFED, or build from source, since hardware-specific transports (RDMA, CUDA) must match the environment.\"}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": false,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

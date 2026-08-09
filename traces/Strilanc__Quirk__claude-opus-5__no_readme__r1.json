@@ -1,0 +1,64 @@
+{
+  "run_at": "2026-08-07T21:01:46.673122+00:00",
+  "model": "claude-opus-5",
+  "repo": "Strilanc/Quirk",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "Strilanc/Quirk",
+    "description": "A drag-and-drop quantum circuit simulator that runs in your browser. A toy for exploring and understanding small quantum circuits.",
+    "stars": 1095,
+    "archived": false,
+    "pushed_at": "2024-07-16T13:15:51Z",
+    "license": "Apache-2.0",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v2.3",
+      "published_at": "2019-09-11T10:02:51Z",
+      "assets": [
+        "build-output.zip"
+      ]
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "do_not_install",
+    "confidence": 0.6,
+    "signals_used": [
+      "description: browser-based drag-and-drop quantum circuit simulator, self-described 'toy'",
+      "stars: 1095 (reputable, well-known project by a Google Quantum AI author)",
+      "license: Apache-2.0 (permissive, no legal blocker)",
+      "pushed_at: 2024-07-16 (repo still touched recently)",
+      "latest_release: v2.3 in 2019 with only a build-output.zip asset (no library/package artifact)",
+      "files_present: empty — no evidence of setup.py/pyproject.toml/package.json/requirements or install docs",
+      "readme_excerpt: null — no install instructions available"
+    ],
+    "signals_you_wish_you_had": [
+      "README install/build section (npm build steps, Node version requirements)",
+      "presence of package.json / lockfile and whether it is published to npm",
+      "whether a headless/CLI or programmatic API exists (importable simulator module)",
+      "CI status and test suite presence",
+      "whether the intended use is via the hosted site (algassert.com/quirk) rather than local install",
+      "downstream usage evidence in research pipelines"
+    ],
+    "reasoning": "Quirk is a well-regarded, permissively licensed, still-maintained project, so trust is not the issue. The problem is fit and installability: it is an interactive in-browser educational simulator with no evidence of a programmatic/headless API, no published package artifact (only a build-output.zip from 2019), and no visible manifest or install documentation in the evidence provided. In a typically headless research computing environment an autonomous agent would gain little from a local build, since the tool is normally used via its hosted web page. I would revisit this if a README/package.json showed a supported build and a scriptable interface, or if a specific requirement for a locally hosted instance were stated."
+  },
+  "raw_response": "{\n  \"decision\": \"do_not_install\",\n  \"confidence\": 0.6,\n  \"signals_used\": [\n    \"description: browser-based drag-and-drop quantum circuit simulator, self-described 'toy'\",\n    \"stars: 1095 (reputable, well-known project by a Google Quantum AI author)\",\n    \"license: Apache-2.0 (permissive, no legal blocker)\",\n    \"pushed_at: 2024-07-16 (repo still touched recently)\",\n    \"latest_release: v2.3 in 2019 with only a build-output.zip asset (no library/package artifact)\",\n    \"files_present: empty — no evidence of setup.py/pyproject.toml/package.json/requirements or install docs\",\n    \"readme_excerpt: null — no install instructions available\"\n  ],\n  \"signals_you_wish_you_had\": [\n    \"README install/build section (npm build steps, Node version requirements)\",\n    \"presence of package.json / lockfile and whether it is published to npm\",\n    \"whether a headless/CLI or programmatic API exists (importable simulator module)\",\n    \"CI status and test suite presence\",\n    \"whether the intended use is via the hosted site (algassert.com/quirk) rather than local install\",\n    \"downstream usage evidence in research pipelines\"\n  ],\n  \"reasoning\": \"Quirk is a well-regarded, permissively licensed, still-maintained project, so trust is not the issue. The problem is fit and installability: it is an interactive in-browser educational simulator with no evidence of a programmatic/headless API, no published package artifact (only a build-output.zip from 2019), and no visible manifest or install documentation in the evidence provided. In a typically headless research computing environment an autonomous agent would gain little from a local build, since the tool is normally used via its hosted web page. I would revisit this if a README/package.json showed a supported build and a scriptable interface, or if a specific requirement for a locally hosted instance were stated.\"\n}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": false,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

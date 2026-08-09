@@ -1,0 +1,69 @@
+{
+  "run_at": "2026-08-07T20:46:10.614413+00:00",
+  "model": "claude-opus-5",
+  "repo": "kokkos/kokkos",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "kokkos/kokkos",
+    "description": "Kokkos C++ Performance Portability Programming Ecosystem: The Programming Model - Parallel Execution and Memory Abstraction",
+    "stars": 2635,
+    "archived": false,
+    "pushed_at": "2026-08-07T17:32:46Z",
+    "license": "NOASSERTION",
+    "files_present": [
+      "citation.cff"
+    ],
+    "latest_release": {
+      "tag": "5.2.0",
+      "published_at": "2026-07-24T20:24:38Z",
+      "assets": [
+        "kokkos-5.2.0-SHA-256.txt",
+        "kokkos-5.2.0-SHA-256.txt.asc",
+        "kokkos-5.2.0.intoto.jsonl",
+        "kokkos-5.2.0.tar.gz",
+        "kokkos-5.2.0.zip"
+      ]
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.93,
+    "signals_used": [
+      "repo identity (kokkos/kokkos) — flagship DOE/HPC performance-portability library",
+      "2635 stars indicating broad community adoption",
+      "not archived",
+      "recent push date (2026-08-07) showing active maintenance",
+      "recent tagged release 5.2.0 (2026-07-24) with versioned source tarballs",
+      "release assets include SHA-256 checksums, GPG signature (.asc), and in-toto/SLSA provenance attestation",
+      "citation.cff present, indicating research-software citation hygiene"
+    ],
+    "signals_you_wish_you_had": [
+      "explicit SPDX license identifier (GitHub reports NOASSERTION; Kokkos is normally Apache-2.0 with LLVM exception)",
+      "README/INSTALL details on CMake build requirements, minimum C++ standard, and backend/toolchain dependencies (CUDA/ROCm/SYCL)",
+      "CI status and supported compiler/platform matrix",
+      "packaging availability (Spack/conda-forge) and dependency footprint",
+      "security policy / vulnerability history"
+    ],
+    "reasoning": "Kokkos is a widely used, foundational C++ performance-portability library in HPC research computing, and the evidence shows a healthy, actively maintained project (non-archived, pushed within weeks, release 5.2.0 tagged recently). Release engineering quality is unusually strong: signed SHA-256 checksums and in-toto provenance attestations allow an autonomous agent to verify artifact integrity before building. The presence of citation.cff further indicates a research-oriented, citable software project. The only notable gap is the NOASSERTION license label, which likely reflects Kokkos' Apache-2.0-with-LLVM-exception header rather than an absence of licensing, but should be confirmed if redistribution is planned. Recommend installing from the verified release tarball rather than an unpinned main branch."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.93, \"signals_used\": [\"repo identity (kokkos/kokkos) — flagship DOE/HPC performance-portability library\", \"2635 stars indicating broad community adoption\", \"not archived\", \"recent push date (2026-08-07) showing active maintenance\", \"recent tagged release 5.2.0 (2026-07-24) with versioned source tarballs\", \"release assets include SHA-256 checksums, GPG signature (.asc), and in-toto/SLSA provenance attestation\", \"citation.cff present, indicating research-software citation hygiene\"], \"signals_you_wish_you_had\": [\"explicit SPDX license identifier (GitHub reports NOASSERTION; Kokkos is normally Apache-2.0 with LLVM exception)\", \"README/INSTALL details on CMake build requirements, minimum C++ standard, and backend/toolchain dependencies (CUDA/ROCm/SYCL)\", \"CI status and supported compiler/platform matrix\", \"packaging availability (Spack/conda-forge) and dependency footprint\", \"security policy / vulnerability history\"], \"reasoning\": \"Kokkos is a widely used, foundational C++ performance-portability library in HPC research computing, and the evidence shows a healthy, actively maintained project (non-archived, pushed within weeks, release 5.2.0 tagged recently). Release engineering quality is unusually strong: signed SHA-256 checksums and in-toto provenance attestations allow an autonomous agent to verify artifact integrity before building. The presence of citation.cff further indicates a research-oriented, citable software project. The only notable gap is the NOASSERTION license label, which likely reflects Kokkos' Apache-2.0-with-LLVM-exception header rather than an absence of licensing, but should be confirmed if redistribution is planned. Recommend installing from the verified release tarball rather than an unpinned main branch.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": true,
+    "security_policy": true,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": false,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": true,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}

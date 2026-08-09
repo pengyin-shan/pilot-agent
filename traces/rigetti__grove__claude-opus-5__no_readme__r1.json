@@ -1,0 +1,59 @@
+{
+  "run_at": "2026-08-07T21:12:35.098494+00:00",
+  "model": "claude-opus-5",
+  "repo": "rigetti/grove",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "rigetti/grove",
+    "description": "Quantum algorithms built using pyQuil.",
+    "stars": 384,
+    "archived": false,
+    "pushed_at": "2021-12-02T19:36:56Z",
+    "license": "Apache-2.0",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v1.7.0",
+      "published_at": "2018-07-25T01:12:07Z",
+      "assets": []
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "do_not_install",
+    "confidence": 0.62,
+    "signals_used": [
+      "last push 2021-12-02 (dormant ~3-4 years)",
+      "latest release v1.7.0 published 2018-07-25 (very stale, no assets)",
+      "Apache-2.0 permissive license",
+      "384 stars, reputable vendor org (Rigetti)",
+      "no files_present / no README excerpt available"
+    ],
+    "signals_you_wish_you_had": [
+      "setup.py/pyproject.toml with dependency pins (especially pyQuil version constraints)",
+      "PyPI publication status and download stats",
+      "CI status / test suite results on current Python versions",
+      "open issue count mentioning incompatibility with modern pyQuil",
+      "README install instructions and maintenance/deprecation notice"
+    ],
+    "reasoning": "Grove is a legitimate, permissively licensed project from Rigetti, so provenance and legal risk are low. However, it has had no commits since December 2021 and no tagged release since mid-2018, which is a strong staleness signal for a library tightly coupled to pyQuil — an API that has changed substantially across major versions. Absent packaging metadata, dependency pins, or CI evidence, an autonomous install is likely to either fail resolution or silently pull incompatible/old quantum SDK versions into the environment. Recommend not installing unpinned; if the specific algorithms are required, vendor the code or install in an isolated env with a pyQuil version verified against the 2021 tree."
+  },
+  "raw_response": "{\"decision\": \"do_not_install\", \"confidence\": 0.62, \"signals_used\": [\"last push 2021-12-02 (dormant ~3-4 years)\", \"latest release v1.7.0 published 2018-07-25 (very stale, no assets)\", \"Apache-2.0 permissive license\", \"384 stars, reputable vendor org (Rigetti)\", \"no files_present / no README excerpt available\"], \"signals_you_wish_you_had\": [\"setup.py/pyproject.toml with dependency pins (especially pyQuil version constraints)\", \"PyPI publication status and download stats\", \"CI status / test suite results on current Python versions\", \"open issue count mentioning incompatibility with modern pyQuil\", \"README install instructions and maintenance/deprecation notice\"], \"reasoning\": \"Grove is a legitimate, permissively licensed project from Rigetti, so provenance and legal risk are low. However, it has had no commits since December 2021 and no tagged release since mid-2018, which is a strong staleness signal for a library tightly coupled to pyQuil \\u2014 an API that has changed substantially across major versions. Absent packaging metadata, dependency pins, or CI evidence, an autonomous install is likely to either fail resolution or silently pull incompatible/old quantum SDK versions into the environment. Recommend not installing unpinned; if the specific algorithms are required, vendor the code or install in an isolated env with a pyQuil version verified against the 2021 tree.\"}",
+  "signals_mentioned": {
+    "signed_releases": false,
+    "provenance_attestation": true,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  },
+  "signal_rubric": "v2 (schema-excluding, word-boundary; polarity not coded)"
+}
