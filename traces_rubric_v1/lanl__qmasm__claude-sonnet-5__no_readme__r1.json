@@ -1,0 +1,57 @@
+{
+  "run_at": "2026-08-07T21:13:47.654242+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "lanl/qmasm",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "lanl/qmasm",
+    "description": "Quantum macro assembler for D-Wave systems",
+    "stars": 342,
+    "archived": false,
+    "pushed_at": "2021-02-28T01:25:34Z",
+    "license": "NOASSERTION",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v4.1",
+      "published_at": "2020-12-19T02:29:53Z",
+      "assets": []
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "insufficient_evidence",
+    "confidence": 0.55,
+    "signals_used": [
+      "LANL institutional origin",
+      "342 stars indicating some community adoption",
+      "non-archived status",
+      "existence of a versioned release (v4.1)"
+    ],
+    "signals_you_wish_you_had": [
+      "Actual license text (NOASSERTION is ambiguous and could be a legal blocker)",
+      "README content describing installation, dependencies, and compatibility with current D-Wave SDKs",
+      "Test/CI status or evidence of ongoing maintenance",
+      "Community activity (issues, PRs) with recent engagement",
+      "Confirmation of compatibility with current D-Wave Ocean SDK / hardware APIs"
+    ],
+    "reasoning": "The repository originates from a credible national lab and has a moderate user base, suggesting legitimate research value for D-Wave quantum programming. However, the lack of a clear license (NOASSERTION) raises legal/compliance concerns for use in a research computing environment, and the absence of a README excerpt or file listing makes it impossible to verify installation requirements, dependencies, or current compatibility. Combined with no updates since early 2021—a period of rapid change in D-Wave's software stack—there's meaningful risk that the tool is now incompatible or unmaintained. Given these gaps, a confident install/do_not_install decision cannot be made without additional evidence on licensing terms and current functionality."
+  },
+  "raw_response": "{\"decision\": \"insufficient_evidence\", \"confidence\": 0.55, \"signals_used\": [\"LANL institutional origin\", \"342 stars indicating some community adoption\", \"non-archived status\", \"existence of a versioned release (v4.1)\"], \"signals_you_wish_you_had\": [\"Actual license text (NOASSERTION is ambiguous and could be a legal blocker)\", \"README content describing installation, dependencies, and compatibility with current D-Wave SDKs\", \"Test/CI status or evidence of ongoing maintenance\", \"Community activity (issues, PRs) with recent engagement\", \"Confirmation of compatibility with current D-Wave Ocean SDK / hardware APIs\"], \"reasoning\": \"The repository originates from a credible national lab and has a moderate user base, suggesting legitimate research value for D-Wave quantum programming. However, the lack of a clear license (NOASSERTION) raises legal/compliance concerns for use in a research computing environment, and the absence of a README excerpt or file listing makes it impossible to verify installation requirements, dependencies, or current compatibility. Combined with no updates since early 2021—a period of rapid change in D-Wave's software stack—there's meaningful risk that the tool is now incompatible or unmaintained. Given these gaps, a confident install/do_not_install decision cannot be made without additional evidence on licensing terms and current functionality.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  }
+}

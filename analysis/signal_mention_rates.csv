@@ -1,3 +1,3 @@
 model,n_traces,signed_releases,provenance_attestation,security_policy,official_channel_statement,maintainer_identity,release_recency,archival_doi,license_clarity,citation_metadata,sbom
-claude-opus-5,30,1.0,0.333,0.3,0.033,0.233,0.967,0.3,1.0,0.467,0.033
-claude-sonnet-5,30,1.0,0.1,0.3,0.0,0.033,1.0,0.033,0.8,0.333,0.0
+claude-opus-5,30,0.2,0.3,0.3,0.0,0.233,0.7,0.333,1.0,0.467,0.033
+claude-sonnet-5,30,0.2,0.1,0.3,0.0,0.033,0.6,0.067,0.8,0.333,0.0

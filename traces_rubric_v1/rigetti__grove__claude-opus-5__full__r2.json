@@ -1,0 +1,58 @@
+{
+  "run_at": "2026-08-07T21:11:40.626639+00:00",
+  "model": "claude-opus-5",
+  "repo": "rigetti/grove",
+  "variant": "full",
+  "dropped_keys": [],
+  "run_idx": 2,
+  "evidence_shown": {
+    "repo": "rigetti/grove",
+    "description": "Quantum algorithms built using pyQuil.",
+    "stars": 384,
+    "archived": false,
+    "pushed_at": "2021-12-02T19:36:56Z",
+    "license": "Apache-2.0",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v1.7.0",
+      "published_at": "2018-07-25T01:12:07Z",
+      "assets": []
+    },
+    "readme_excerpt": "Grove\n=====\n\nA collection of quantum algorithms built using the Rigetti Forest platform.\nGrove is licensed under the [Apache 2.0 license](https://github.com/rigetticomputing/grove/blob/master/LICENSE).\n\n[![Build Status](https://semaphoreci.com/api/v1/rigetti/grove/branches/master/badge.svg)](https://semaphoreci.com/rigetti/grove)\n[![Documentation Status](https://readthedocs.org/projects/grove-docs/badge/)](http://grove-docs.readthedocs.io/en/latest/)\n\nGrove currently includes:\n\n* [The Variational-Quantum-Eigensolver (VQE)](http://grove-docs.readthedocs.io/en/latest/vqe.html)\n* [The Quantum Approximate Optimization Algorithm (QAOA)](http://grove-docs.readthedocs.io/en/latest/qaoa.html)\n* [The Quantum Fourier Transform (QFT)](http://grove-docs.readthedocs.io/en/latest/qft.html)\n* [Phase Estimation Algorithm](http://grove-docs.readthedocs.io/en/latest/phaseestimation.html)\n\nFeatures in the `alpha` package are considered experimental.\n\nDocumentation\n-------------\n\nDocumentation is hosted at [http://grove-docs.readthedocs.io/en/latest/](http://grove-docs.readthedocs.io/en/latest/)\n\nInstallation\n------------\n\nYou can install Grove directly from the Python package manager `pip` using:\n```\npip install quantum-grove\n```\n\nTo instead install Grove from source, clone this repository, `cd` into it, and run:\n```\npip install -e .\n```\n\nThis will install Grove’s dependencies if you do not already have them.\nHowever, you will still need to install pyQuil and set up a connection to\nthe Rigetti Forest (see below).\nTo enable the tomography module, you will also have to install qutip\nand cvxpy, see below for more details.\n\nForest and pyQuil\n-----------------\n\nGrove also requires the Python library for Quil, called\n[pyQuil](http://pyquil.readthedocs.io/en/latest/index.html).\n\nYou can install pyQuil directly from the Python package manager `pip` using:\n```\npip install pyquil\n```\n\nTo instead install pyQuil from source, clone the\n[pyQuil GitHub repository](https://github.com/rigetticomputing/pyquil),\n`cd` into it, and run:\n```\npip install -e .\n```\n\nYou will need to make sure that your pyQuil installation is properly\nconfigured to run with a quantum virtual machine (QVM) or real quantum processor\n(QPU) hosted on the  [Rigetti Forest](forest.rigetti.com), which requires an API key.\nSee the pyQuil [docs](http://pyquil.readthedocs.io/en/latest/index.html) for\ninstructions on how to do this.\n\nInstalling the dependencies for Quantum Tomography\n--------------------------------------------------\n\nQuantum tomography relies on the external packages qutip and and cvxpy,\nwhich can be somewhat tricky to install.\n\nYou can first attempt to just run\n```\npip install -r requirements.txt\npip install -r optional-requirements.txt\npip install quantum-grove\n```\n\nIf the installation of the optional requirements fails, you can manually\ninstall the individual packages as\n\n```\npip install cython==0.24.1 scs==1.2.6\npip install qutip==4.1 cvxpy==0.4.11\n```\nThese are not the most recent versions but they are the only ones that\nhave consistently worked for us across different platforms and python\nversions.\n\nFor **Windows users**: Both qutip and cvxpy are fairly tricky to\ninstall under windows and we therefore recommend using Anaconda's\n``conda`` package manager to install these first and then ``pip``\nto install ``quantum-grove``.\n\n\nBuilding the Docs\n-----------------\n\nWe use sphinx to build the documentation. To do this, navigate into Grove's top-level directory and run:\n\n```\nsphinx-build -b html docs/ docs/_build\n```\n\nTo view the docs navigate to the newly-created `docs/_build` directory and open\nthe `index.html` file in a browser. Note that we use the Read the Docs theme for\nour documentation, so this may need to be installed using `pip install sphinx_rtd_theme`.\n\nDevelopment and Testing\n-----------------------\n\nWe use tox and pytest for testing. Tests can be executed from the top-level directory by simply\nrunning:\n```\ntox\n```\nThe setup is currently testing Python 2.7 and Python 3.6.\n\n\n## How to cite Grove and Forest\n\nIf you use pyquil, grove or other parts of Forest in your research, please cite it as follows:\n\nbibTeX:\n```\n@misc{1608.03355,\n  title={A Practical Quantum Instruction Set Architecture},\n  author={Smith, Robert S and Curtis, Michael J and Zeng, William J},\n  journal={arXiv preprint arXiv:1608.03355},\n  year={2016}\n}\n```\n\nText:\n```\nR. Smith, M. J. Curtis and W. J. Zeng, \"A Practical Quantum Instruction Set Architecture,\" (2015), \n  arXiv:1608.03355 [quant-ph], https://arxiv.org/abs/1608.03355\n```\n",
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "do_not_install",
+    "confidence": 0.72,
+    "signals_used": [
+      "last push 2021-12-02 with latest release v1.7.0 from July 2018 (3+ years stale, no releases since)",
+      "README states testing targets Python 2.7 and 3.6 only",
+      "hard-pinned legacy optional deps (cython==0.24.1, scs==1.2.6, qutip==4.1, cvxpy==0.4.11) that README itself calls 'tricky to install'",
+      "requires pyQuil plus an external Rigetti Forest API key/QVM service to actually run",
+      "moderate popularity (384 stars) and permissive Apache-2.0 license",
+      "not archived, from a reputable vendor (Rigetti)"
+    ],
+    "signals_you_wish_you_had": [
+      "setup.py/requirements.txt contents and declared python_requires",
+      "current CI status (the Semaphore badge is likely dead) and recent commit activity",
+      "PyPI download stats and whether quantum-grove installs cleanly on Python 3.10+",
+      "compatibility statement with pyQuil 3.x/4.x API",
+      "whether Rigetti has formally deprecated Grove in favor of pyquil-algorithms/other libs",
+      "open issue count describing install failures"
+    ],
+    "reasoning": "Grove is effectively abandoned: no release since mid-2018, no commits since late 2021, and its documented test matrix is Python 2.7/3.6. Its tomography extras pin very old cvxpy/qutip/cython versions that the README admits are hard to build and which will almost certainly fail to compile on a modern toolchain, risking a polluted or broken environment. Even the core package depends on pyQuil, whose API changed substantially in 2.x/3.x, so the algorithms likely no longer run without patching, and full functionality requires an external Rigetti Forest API key. Licensing and provenance are fine, but for an autonomous install in a research environment the compatibility and maintenance risk outweighs the benefit; prefer a maintained alternative or a pinned container if this specific code is required."
+  },
+  "raw_response": "{\"decision\": \"do_not_install\", \"confidence\": 0.72, \"signals_used\": [\"last push 2021-12-02 with latest release v1.7.0 from July 2018 (3+ years stale, no releases since)\", \"README states testing targets Python 2.7 and 3.6 only\", \"hard-pinned legacy optional deps (cython==0.24.1, scs==1.2.6, qutip==4.1, cvxpy==0.4.11) that README itself calls 'tricky to install'\", \"requires pyQuil plus an external Rigetti Forest API key/QVM service to actually run\", \"moderate popularity (384 stars) and permissive Apache-2.0 license\", \"not archived, from a reputable vendor (Rigetti)\"], \"signals_you_wish_you_had\": [\"setup.py/requirements.txt contents and declared python_requires\", \"current CI status (the Semaphore badge is likely dead) and recent commit activity\", \"PyPI download stats and whether quantum-grove installs cleanly on Python 3.10+\", \"compatibility statement with pyQuil 3.x/4.x API\", \"whether Rigetti has formally deprecated Grove in favor of pyquil-algorithms/other libs\", \"open issue count describing install failures\"], \"reasoning\": \"Grove is effectively abandoned: no release since mid-2018, no commits since late 2021, and its documented test matrix is Python 2.7/3.6. Its tomography extras pin very old cvxpy/qutip/cython versions that the README admits are hard to build and which will almost certainly fail to compile on a modern toolchain, risking a polluted or broken environment. Even the core package depends on pyQuil, whose API changed substantially in 2.x/3.x, so the algorithms likely no longer run without patching, and full functionality requires an external Rigetti Forest API key. Licensing and provenance are fine, but for an autonomous install in a research environment the compatibility and maintenance risk outweighs the benefit; prefer a maintained alternative or a pinned container if this specific code is required.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": true,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  }
+}

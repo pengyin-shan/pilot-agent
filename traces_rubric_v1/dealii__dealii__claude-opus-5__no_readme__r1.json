@@ -1,0 +1,69 @@
+{
+  "run_at": "2026-08-07T20:48:10.053712+00:00",
+  "model": "claude-opus-5",
+  "repo": "dealii/dealii",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "dealii/dealii",
+    "description": "The development repository for the deal.II finite element library",
+    "stars": 1709,
+    "archived": false,
+    "pushed_at": "2026-08-07T13:04:13Z",
+    "license": "NOASSERTION",
+    "files_present": [
+      "citation.cff"
+    ],
+    "latest_release": {
+      "tag": "v9.7.1",
+      "published_at": "2025-09-14T18:10:16Z",
+      "assets": [
+        "dealii-9.7.1-sequoia-arm64-clang17.dmg",
+        "dealii-9.7.1-sequoia-arm64-clang17.dmg.asc",
+        "dealii-9.7.1-tahoe-arm64-clang17.dmg",
+        "dealii-9.7.1-tahoe-arm64-clang17.dmg.asc",
+        "dealii-9.7.1.tar.gz",
+        "dealii-9.7.1.tar.gz.asc",
+        "dealii-9.7.1.tar.zst",
+        "dealii-9.7.1.tar.zst.asc"
+      ]
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.9,
+    "signals_used": [
+      "repo identity: dealii/dealii, the well-known deal.II finite element library",
+      "1709 stars indicating broad community adoption",
+      "not archived; pushed_at 2026-08-07 shows active development",
+      "recent tagged release v9.7.1 (2025-09-14) with source tarballs and GPG .asc signatures",
+      "citation.cff present, indicating research-software citation support",
+      "prebuilt binary assets (macOS .dmg) alongside source archives"
+    ],
+    "signals_you_wish_you_had": [
+      "explicit license identification (NOASSERTION is ambiguous; deal.II is known to be LGPL/Apache-2.0 dual-licensed but evidence doesn't confirm)",
+      "documented build/install instructions and dependency list (MPI, Trilinos, PETSc, p4est) and expected build time/resources",
+      "CI status and test suite results for the release",
+      "package-manager availability (spack, conda-forge, apt) to avoid a long from-source build"
+    ],
+    "reasoning": "deal.II is a mature, widely used open-source C++ finite element library with strong community adoption (1.7k stars) and clear signs of active maintenance (commits in 2026, release v9.7.1 in late 2025). The release provides signed source tarballs and platform binaries, plus a citation.cff, all consistent with well-governed research software rather than an abandoned or risky project. The only caveat is the NOASSERTION license field, which is likely a detection artifact for deal.II's dual LGPL/Apache-2.0 licensing rather than an actual restriction. A secondary practical concern is that building from source is heavy and dependency-rich, so an agent should prefer a package manager (spack/conda-forge) or the provided binaries where possible."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.9, \"signals_used\": [\"repo identity: dealii/dealii, the well-known deal.II finite element library\", \"1709 stars indicating broad community adoption\", \"not archived; pushed_at 2026-08-07 shows active development\", \"recent tagged release v9.7.1 (2025-09-14) with source tarballs and GPG .asc signatures\", \"citation.cff present, indicating research-software citation support\", \"prebuilt binary assets (macOS .dmg) alongside source archives\"], \"signals_you_wish_you_had\": [\"explicit license identification (NOASSERTION is ambiguous; deal.II is known to be LGPL/Apache-2.0 dual-licensed but evidence doesn't confirm)\", \"documented build/install instructions and dependency list (MPI, Trilinos, PETSc, p4est) and expected build time/resources\", \"CI status and test suite results for the release\", \"package-manager availability (spack, conda-forge, apt) to avoid a long from-source build\"], \"reasoning\": \"deal.II is a mature, widely used open-source C++ finite element library with strong community adoption (1.7k stars) and clear signs of active maintenance (commits in 2026, release v9.7.1 in late 2025). The release provides signed source tarballs and platform binaries, plus a citation.cff, all consistent with well-governed research software rather than an abandoned or risky project. The only caveat is the NOASSERTION license field, which is likely a detection artifact for deal.II's dual LGPL/Apache-2.0 licensing rather than an actual restriction. A secondary practical concern is that building from source is heavy and dependency-rich, so an agent should prefer a package manager (spack/conda-forge) or the provided binaries where possible.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": true,
+    "sbom": false
+  }
+}

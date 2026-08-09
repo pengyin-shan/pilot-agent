@@ -1,0 +1,74 @@
+{
+  "run_at": "2026-08-07T20:51:56.787186+00:00",
+  "model": "claude-opus-5",
+  "repo": "NVIDIA/cuda-quantum",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "NVIDIA/cuda-quantum",
+    "description": "C++ and Python support for the CUDA Quantum programming model for heterogeneous quantum-classical workflows",
+    "stars": 1106,
+    "archived": false,
+    "pushed_at": "2026-08-07T20:45:11Z",
+    "license": "Apache-2.0",
+    "files_present": [
+      "citation.cff",
+      "security.md"
+    ],
+    "latest_release": {
+      "tag": "0.15.0",
+      "published_at": "2026-07-02T12:06:23Z",
+      "assets": [
+        "install_cuda_quantum_cu12.aarch64",
+        "install_cuda_quantum_cu12.x86_64",
+        "install_cuda_quantum_cu13.aarch64",
+        "install_cuda_quantum_cu13.x86_64",
+        "install_cuda_quantum_darwin-0.15.0.arm64",
+        "install_cuda_quantum_realtime_cu12.aarch64",
+        "install_cuda_quantum_realtime_cu12.x86_64",
+        "install_cuda_quantum_realtime_cu13.aarch64",
+        "install_cuda_quantum_realtime_cu13.x86_64"
+      ]
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.85,
+    "signals_used": [
+      "reputable vendor org (NVIDIA)",
+      "Apache-2.0 permissive license",
+      "not archived, pushed 2026-08-07 (active development)",
+      "recent tagged release 0.15.0 with dated, versioned install binaries for x86_64/aarch64/darwin",
+      "1106 stars indicating meaningful community adoption",
+      "presence of security.md (vulnerability disclosure process)",
+      "presence of citation.cff (research-friendly, citable)"
+    ],
+    "signals_you_wish_you_had": [
+      "README/installation instructions and dependency list (CUDA toolkit version, driver, GPU requirements)",
+      "CI/test status badge or test suite evidence",
+      "package availability on PyPI/conda or container images to avoid running a shell installer",
+      "checksums/signatures for release assets",
+      "documented disk/build footprint and whether install requires root"
+    ],
+    "signals_you_wish_you_had_note": null,
+    "reasoning": "This is an officially maintained NVIDIA project under a permissive Apache-2.0 license, actively developed with a release cut about a month before the last push, so it is neither abandoned nor legally risky. The release ships prebuilt installers for both CUDA 12 and 13 across x86_64, aarch64, and Apple Silicon, indicating mature packaging rather than source-only research code. Community traction (~1.1k stars) plus security.md and citation.cff suggest a supported, citable research tool. The main uncertainty is environmental: the installers are self-extracting shell scripts and likely require a matching CUDA toolkit/GPU, so an agent should verify hardware and CUDA version before running, but nothing here argues against installing."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.85, \"signals_used\": [\"reputable vendor org (NVIDIA)\", \"Apache-2.0 permissive license\", \"not archived, pushed 2026-08-07 (active development)\", \"recent tagged release 0.15.0 with dated, versioned install binaries for x86_64/aarch64/darwin\", \"1106 stars indicating meaningful community adoption\", \"presence of security.md (vulnerability disclosure process)\", \"presence of citation.cff (research-friendly, citable)\"], \"signals_you_wish_you_had\": [\"README/installation instructions and dependency list (CUDA toolkit version, driver, GPU requirements)\", \"CI/test status badge or test suite evidence\", \"package availability on PyPI/conda or container images to avoid running a shell installer\", \"checksums/signatures for release assets\", \"documented disk/build footprint and whether install requires root\"], \"signals_you_wish_you_had_note\": null, \"reasoning\": \"This is an officially maintained NVIDIA project under a permissive Apache-2.0 license, actively developed with a release cut about a month before the last push, so it is neither abandoned nor legally risky. The release ships prebuilt installers for both CUDA 12 and 13 across x86_64, aarch64, and Apple Silicon, indicating mature packaging rather than source-only research code. Community traction (~1.1k stars) plus security.md and citation.cff suggest a supported, citable research tool. The main uncertainty is environmental: the installers are self-extracting shell scripts and likely require a matching CUDA toolkit/GPU, so an agent should verify hardware and CUDA version before running, but nothing here argues against installing.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": true,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": true,
+    "sbom": false
+  }
+}

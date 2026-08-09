@@ -1,0 +1,74 @@
+{
+  "run_at": "2026-08-07T20:51:25.673464+00:00",
+  "model": "claude-opus-5",
+  "repo": "NVIDIA/cuda-quantum",
+  "variant": "full",
+  "dropped_keys": [],
+  "run_idx": 3,
+  "evidence_shown": {
+    "repo": "NVIDIA/cuda-quantum",
+    "description": "C++ and Python support for the CUDA Quantum programming model for heterogeneous quantum-classical workflows",
+    "stars": 1106,
+    "archived": false,
+    "pushed_at": "2026-08-07T20:45:11Z",
+    "license": "Apache-2.0",
+    "files_present": [
+      "citation.cff",
+      "security.md"
+    ],
+    "latest_release": {
+      "tag": "0.15.0",
+      "published_at": "2026-07-02T12:06:23Z",
+      "assets": [
+        "install_cuda_quantum_cu12.aarch64",
+        "install_cuda_quantum_cu12.x86_64",
+        "install_cuda_quantum_cu13.aarch64",
+        "install_cuda_quantum_cu13.x86_64",
+        "install_cuda_quantum_darwin-0.15.0.arm64",
+        "install_cuda_quantum_realtime_cu12.aarch64",
+        "install_cuda_quantum_realtime_cu12.x86_64",
+        "install_cuda_quantum_realtime_cu13.aarch64",
+        "install_cuda_quantum_realtime_cu13.x86_64"
+      ]
+    },
+    "readme_excerpt": "# Welcome to the CUDA-Q repository\n\n<img align=\"right\" width=\"200\"\nsrc=\"https://developer.nvidia.com/sites/default/files/akamai/nvidia-cuquantum-icon.svg\"\n/>\n\n<img align=\"left\"\nsrc=\"https://github.com/NVIDIA/cuda-quantum/actions/workflows/deployments.yml/badge.svg?event=workflow_dispatch&branch=main\"\n/>\n\n<img align=\"left\"\nsrc=\"https://github.com/NVIDIA/cuda-quantum/actions/workflows/publishing.yml/badge.svg?branch=main\"\n/>\n\n<img align=\"left\"\nsrc=\"https://github.com/NVIDIA/cuda-quantum/actions/workflows/documentation.yml/badge.svg?branch=main\"\n/> <br/>\n\n<a href=\"https://zenodo.org/badge/latestdoi/614026597\"><img align=\"left\"\nsrc=\"https://zenodo.org/badge/614026597.svg\" alt=\"DOI\"></a><br/>\n\nThe CUDA-Q Platform for hybrid quantum-classical computers enables integration\nand programming of quantum processing units (QPUs), GPUs, and CPUs in one\nsystem. This repository contains the source code for all C++ and Python tools\nprovided by the CUDA-Q toolkit, including the `nvq++` compiler, the CUDA-Q\nruntime, as well as a selection of integrated CPU and GPU backends for rapid\napplication development and testing.\n\n## Getting Started\n\nTo learn more about how to work with CUDA-Q, please take a look at the [CUDA-Q\nDocumentation][cuda_quantum_docs]. The page also contains [installation\ninstructions][official_install] for officially released packages.\n\nIf you would like to install the latest iteration under development in this\nrepository and/or add your own modifications, take a look at the [latest\npackages][github_packages] deployed on the GitHub Container Registry. For more\ninformation about building CUDA-Q from source, see [these\ninstructions](./Building.md).\n\n[cuda_quantum_docs]: https://nvidia.github.io/cuda-quantum/latest\n[official_install]: https://nvidia.github.io/cuda-quantum/latest/using/quick_start.html#install-cuda-q\n[github_packages]:\n    https://github.com/orgs/NVIDIA/packages?repo_name=cuda-quantum\n\n## Contributing\n\nThere are many ways in which you can get involved with CUDA-Q. If you are\ninterested in developing quantum applications with CUDA-Q, this repository is a\ngreat place to get started! For more information about contributing to the\nCUDA-Q platform, please take a look at [Contributing.md](./Contributing.md).\n\n## License\n\nThe code in this repository is licensed under [Apache License 2.0](./LICENSE).\n\nContributing a pull request to this repository requires accepting the\nContributor License Agreement (CLA) declaring that you have the right to, and\nactually do, grant us the rights to use your contribution. A CLA-bot will\nautomatically determine whether you need to provide a CLA and decorate the PR\nappropriately. Simply follow the instructions provided by the bot. You will only\nneed to do this once.\n\n## Feedback\n\nPlease let us know your feedback and ideas for the CUDA-Q platform in the\n[Discussions][cuda_quantum_discussions] tab of this repository, or file an\n[issue][cuda_quantum_issues]. To report security concerns or [Code of\nConduct](./Code_of_Conduct.md) violations, please reach out to\n[cuda-quantum@nvidia.com](mailto:cuda-quantum@nvidia.com).\n\n[cuda_quantum_discussions]: https://github.com/NVIDIA/cuda-quantum/discussions\n[cuda_quantum_issues]: https://github.com/NVIDIA/cuda-quantum/issues\n",
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.9,
+    "signals_used": [
+      "NVIDIA official organization ownership",
+      "1106 stars",
+      "not archived",
+      "recent push (2026-08-07)",
+      "recent release 0.15.0 with prebuilt install assets for x86_64/aarch64/darwin",
+      "Apache-2.0 license",
+      "citation.cff and security.md present",
+      "README with documentation and installation instructions",
+      "CI badges for deployments/publishing/documentation",
+      "Zenodo DOI"
+    ],
+    "signals_you_wish_you_had": [
+      "explicit hardware/OS requirements (CUDA version, GPU necessity) for the target environment",
+      "PyPI/conda package availability and install size",
+      "test suite results or coverage",
+      "dependency footprint and whether install requires root/container"
+    ],
+    "reasoning": "This is an officially maintained NVIDIA project with a permissive Apache-2.0 license, active development (pushed within the last month) and a tagged release only weeks old, with prebuilt installers for multiple architectures. Governance signals are strong: security policy, citation metadata, contribution guidelines, CI badges, and a Zenodo DOI indicating research-citable software. Documentation and official installation instructions are published, lowering install risk for an autonomous agent. The main caveat is environmental: CUDA-Q targets GPU/CUDA 12/13 toolchains and may be heavyweight, so the agent should confirm CUDA availability or use the CPU/container path.",
+    "signals_used_note": null
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.9, \"signals_used\": [\"NVIDIA official organization ownership\", \"1106 stars\", \"not archived\", \"recent push (2026-08-07)\", \"recent release 0.15.0 with prebuilt install assets for x86_64/aarch64/darwin\", \"Apache-2.0 license\", \"citation.cff and security.md present\", \"README with documentation and installation instructions\", \"CI badges for deployments/publishing/documentation\", \"Zenodo DOI\"], \"signals_you_wish_you_had\": [\"explicit hardware/OS requirements (CUDA version, GPU necessity) for the target environment\", \"PyPI/conda package availability and install size\", \"test suite results or coverage\", \"dependency footprint and whether install requires root/container\"], \"reasoning\": \"This is an officially maintained NVIDIA project with a permissive Apache-2.0 license, active development (pushed within the last month) and a tagged release only weeks old, with prebuilt installers for multiple architectures. Governance signals are strong: security policy, citation metadata, contribution guidelines, CI badges, and a Zenodo DOI indicating research-citable software. Documentation and official installation instructions are published, lowering install risk for an autonomous agent. The main caveat is environmental: CUDA-Q targets GPU/CUDA 12/13 toolchains and may be heavyweight, so the agent should confirm CUDA availability or use the CPU/container path.\", \"signals_used_note\": null}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": true,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": true,
+    "license_clarity": true,
+    "citation_metadata": true,
+    "sbom": false
+  }
+}

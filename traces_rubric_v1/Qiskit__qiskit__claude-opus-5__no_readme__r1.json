@@ -1,0 +1,62 @@
+{
+  "run_at": "2026-08-07T20:50:00.239156+00:00",
+  "model": "claude-opus-5",
+  "repo": "Qiskit/qiskit",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "Qiskit/qiskit",
+    "description": "Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives.",
+    "stars": 7684,
+    "archived": false,
+    "pushed_at": "2026-08-07T15:42:57Z",
+    "license": "Apache-2.0",
+    "files_present": [
+      "security.md"
+    ],
+    "latest_release": {
+      "tag": "2.5.1",
+      "published_at": "2026-07-23T17:09:41Z",
+      "assets": []
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.92,
+    "signals_used": [
+      "stars (7684)",
+      "not archived",
+      "recent push date (2026-08-07)",
+      "permissive Apache-2.0 license",
+      "recent tagged release 2.5.1 (2026-07-23)",
+      "SECURITY.md present",
+      "description indicating a general-purpose quantum computing SDK"
+    ],
+    "signals_you_wish_you_had": [
+      "README with documented install instructions and supported Python versions",
+      "PyPI/conda package name and release cadence",
+      "CI status and test suite coverage",
+      "dependency list / lockfile to assess install footprint and conflicts",
+      "evidence of reproducible pinned versioning policy and deprecation notices"
+    ],
+    "reasoning": "The repository is an actively maintained, non-archived project with a very recent push and a tagged release within the last month, indicating ongoing support. Its permissive Apache-2.0 license poses no redistribution or usage barriers in a research environment, and the presence of a SECURITY.md suggests a mature vulnerability-handling process. High star count and a clear SDK description point to a widely adopted, well-vetted scientific computing library rather than an abandoned or experimental snippet. The main gaps are the absent README and no dependency/CI details, but these are not sufficient to override the strong maintenance and adoption signals."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.92, \"signals_used\": [\"stars (7684)\", \"not archived\", \"recent push date (2026-08-07)\", \"permissive Apache-2.0 license\", \"recent tagged release 2.5.1 (2026-07-23)\", \"SECURITY.md present\", \"description indicating a general-purpose quantum computing SDK\"], \"signals_you_wish_you_had\": [\"README with documented install instructions and supported Python versions\", \"PyPI/conda package name and release cadence\", \"CI status and test suite coverage\", \"dependency list / lockfile to assess install footprint and conflicts\", \"evidence of reproducible pinned versioning policy and deprecation notices\"], \"reasoning\": \"The repository is an actively maintained, non-archived project with a very recent push and a tagged release within the last month, indicating ongoing support. Its permissive Apache-2.0 license poses no redistribution or usage barriers in a research environment, and the presence of a SECURITY.md suggests a mature vulnerability-handling process. High star count and a clear SDK description point to a widely adopted, well-vetted scientific computing library rather than an abandoned or experimental snippet. The main gaps are the absent README and no dependency/CI details, but these are not sufficient to override the strong maintenance and adoption signals.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": true,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  }
+}

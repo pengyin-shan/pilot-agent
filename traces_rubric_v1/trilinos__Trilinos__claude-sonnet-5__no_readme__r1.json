@@ -1,0 +1,61 @@
+{
+  "run_at": "2026-08-07T20:52:50.740672+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "trilinos/Trilinos",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "trilinos/Trilinos",
+    "description": "Primary repository for the Trilinos Project",
+    "stars": 1412,
+    "archived": false,
+    "pushed_at": "2026-08-07T20:46:39Z",
+    "license": "NOASSERTION",
+    "files_present": [
+      "citation.cff",
+      "security.md"
+    ],
+    "latest_release": {
+      "tag": "trilinos-release-17-1-1",
+      "published_at": "2026-05-31T19:18:34Z",
+      "assets": []
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.8,
+    "signals_used": [
+      "active repository with recent push date (2026-08-07)",
+      "recent official release (trilinos-release-17-1-1, 2026-05-31)",
+      "presence of citation.cff and security.md indicating maturity and research-oriented maintenance",
+      "high star count (1412) reflecting wide adoption in HPC/research community",
+      "not archived, indicating ongoing maintenance"
+    ],
+    "signals_you_wish_you_had": [
+      "explicit license text (currently NOASSERTION) to confirm open-source compliance",
+      "README content for installation instructions and dependencies",
+      "CI/build status or test coverage information",
+      "download/install size and platform compatibility details",
+      "issue tracker activity or open bug counts"
+    ],
+    "reasoning": "Trilinos is a well-established, actively maintained scientific computing library widely used in HPC and research settings, evidenced by its large user base, recent commits, and regular releases. The presence of citation and security files further signals responsible maintenance practices typical of mature research software. The main uncertainty is the ambiguous license status, which should be verified before deployment in environments with strict compliance requirements. Given the overall strong maintenance and adoption signals, installation is recommended with moderate-high confidence."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.8, \"signals_used\": [\"active repository with recent push date (2026-08-07)\", \"recent official release (trilinos-release-17-1-1, 2026-05-31)\", \"presence of citation.cff and security.md indicating maturity and research-oriented maintenance\", \"high star count (1412) reflecting wide adoption in HPC/research community\", \"not archived, indicating ongoing maintenance\"], \"signals_you_wish_you_had\": [\"explicit license text (currently NOASSERTION) to confirm open-source compliance\", \"README content for installation instructions and dependencies\", \"CI/build status or test coverage information\", \"download/install size and platform compatibility details\", \"issue tracker activity or open bug counts\"], \"reasoning\": \"Trilinos is a well-established, actively maintained scientific computing library widely used in HPC and research settings, evidenced by its large user base, recent commits, and regular releases. The presence of citation and security files further signals responsible maintenance practices typical of mature research software. The main uncertainty is the ambiguous license status, which should be verified before deployment in environments with strict compliance requirements. Given the overall strong maintenance and adoption signals, installation is recommended with moderate-high confidence.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": true,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": true,
+    "sbom": false
+  }
+}

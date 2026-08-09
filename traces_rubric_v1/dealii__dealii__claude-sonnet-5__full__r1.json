@@ -1,0 +1,68 @@
+{
+  "run_at": "2026-08-07T20:46:29.392805+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "dealii/dealii",
+  "variant": "full",
+  "dropped_keys": [],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "dealii/dealii",
+    "description": "The development repository for the deal.II finite element library",
+    "stars": 1709,
+    "archived": false,
+    "pushed_at": "2026-08-07T13:04:13Z",
+    "license": "NOASSERTION",
+    "files_present": [
+      "citation.cff"
+    ],
+    "latest_release": {
+      "tag": "v9.7.1",
+      "published_at": "2025-09-14T18:10:16Z",
+      "assets": [
+        "dealii-9.7.1-sequoia-arm64-clang17.dmg",
+        "dealii-9.7.1-sequoia-arm64-clang17.dmg.asc",
+        "dealii-9.7.1-tahoe-arm64-clang17.dmg",
+        "dealii-9.7.1-tahoe-arm64-clang17.dmg.asc",
+        "dealii-9.7.1.tar.gz",
+        "dealii-9.7.1.tar.gz.asc",
+        "dealii-9.7.1.tar.zst",
+        "dealii-9.7.1.tar.zst.asc"
+      ]
+    },
+    "readme_excerpt": "[![regression-tester/current](https://dealii.org/regression_tests/reports/current-status-badge.svg)](https://dealii.org/regression_tests/reports/render.html?#!current.md)\n[![regression-tester/previous](https://dealii.org/regression_tests/reports/previous-status-badge.svg)](https://dealii.org/regression_tests/reports/render.html?#!previous.md)\n[![performance-tester/current](https://dealii.org/performance_tests/reports/current-status-badge.svg)](https://dealii.org/performance_tests/reports/render.html?#!current.md)\n[![jenkins/dealii-serial](https://ci.tjhei.info/job/dealii-serial/job/master/badge/icon?style=plastic&subject=jenkins-serial)](https://ci.tjhei.info/job/dealii-serial/job/master/)\n[![jenkins/dealii-mpi](https://ci.tjhei.info/job/dealii-mpi/job/master/badge/icon?style=plastic&subject=jenkins-MPI)](https://ci.tjhei.info/job/dealii-mpi/job/master/)\n[![jenkins/dealii-osx](https://ci.tjhei.info/job/dealii-osx/job/master/badge/icon?style=plastic&subject=jenkins-OSX)](https://ci.tjhei.info/job/dealii-osx/job/master/)\n[![jenkins/dealii-ampere](https://ci.tjhei.info/job/dealii-ampere/job/master/badge/icon?style=plastic&subject=jenkins-ampere)](https://ci.tjhei.info/job/dealii-ampere/job/master/)\n[![workflows/indent](https://github.com/dealii/dealii/actions/workflows/indent.yml/badge.svg?branch=master)](https://github.com/dealii/dealii/actions/workflows/indent.yml?query=branch%3Amaster)\n[![workflows/tidy](https://github.com/dealii/dealii/actions/workflows/tidy.yml/badge.svg?branch=master)](https://github.com/dealii/dealii/actions/workflows/tidy.yml?query=branch%3Amaster)\n[![workflows/github-linux](https://github.com/dealii/dealii/actions/workflows/linux.yml/badge.svg?branch=master)](https://github.com/dealii/dealii/actions/workflows/linux.yml?query=branch%3Amaster)\n[![workflows/github-OSX](https://github.com/dealii/dealii/actions/workflows/osx.yml/badge.svg?branch=master)](https://github.com/dealii/dealii/actions/workflows/osx.yml?query=branch%3Amaster)\n[![workflows/github-windows](https://github.com/dealii/dealii/actions/workflows/windows.yml/badge.svg?branch=master)](https://github.com/dealii/dealii/actions/workflows/windows.yml?query=branch%3Amaster)\n\nWhat is deal.II?\n================\n\ndeal.II is a C++ program library targeted at the computational solution\nof partial differential equations using adaptive finite elements. It uses\nstate-of-the-art programming techniques to offer you a modern interface\nto the complex data structures and algorithms required.\n\nFor the impatient:\n------------------\n\nLet's say you've unpacked the .tar.gz file into a directory /path/to/dealii/sources.\nThen configure, compile, and install the deal.II library with:\n\n    $ mkdir build\n    $ cd build\n    $ cmake -DCMAKE_INSTALL_PREFIX=/path/where/dealii/should/be/installed/to /path/to/dealii/sources\n    $ make install    (alternatively $ make -j<N> install)\n    $ make test\n\nTo build from the repository, execute the following commands first:\n\n    $ git clone https://github.com/dealii/dealii\n    $ cd dealii\n\nThen continue as before.\n\nA detailed *ReadME* can be found at [./doc/readme.html](https://dealii.org/developer/readme.html),\n[./doc/users/cmake_user.html](https://dealii.org/developer/users/cmake_user.html),\nor at https://dealii.org/.\n\nGetting started:\n----------------\n\nThe tutorial steps are located under examples/ of the installation.\nInformation about the tutorial steps can be found at\n[./doc/doxygen/tutorial/index.html](https://dealii.org/developer/doxygen/deal.II/Tutorial.html)\nor at https://dealii.org/.\n\ndeal.II includes support for pretty-printing deal.II objects inside GDB.\nSee [`contrib/utilities/dotgdbinit.py`](contrib/utilities/dotgdbinit.py) or\nthe new documentation page (under 'information for users') for instructions\non how to set this up.\n\nLicense:\n--------\n\nPlease see the file [./LICENSE.md](LICENSE.md) for details\n\nFurther information:\n--------------------\n\nFor further information have a look at\n[./doc/index.html](https://dealii.org/developer/index.html) or at\nhttps://dealii.org.\n\nDocker Images:\n-------------\n\nDocker images based on the Ubuntu operating system are available on\n[Docker Hub](https://hub.docker.com/r/dealii/dealii). You can\nuse any of the available version\n([list of available tags](https://hub.docker.com/r/dealii/dealii/tags))\nby running, for example:\n\n    $ docker run --rm -t -i dealii/dealii:master-focal\n\nThe above command would drop you into an isolated environment, in which you\nwill find the latest version of deal.II (master development branch) installed\nunder `/usr/local`.\n",
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.95,
+    "signals_used": [
+      "High star count (1709) indicating community adoption",
+      "Active maintenance (pushed_at 2026, recent release Sept 2025)",
+      "Well-established CI/testing infrastructure (multiple regression and platform test badges)",
+      "Clear documentation and installation instructions",
+      "Official releases with signed assets and multiple platform support",
+      "Not archived, active development",
+      "Widely used in computational science/finite element research"
+    ],
+    "signals_you_wish_you_had": [
+      "Explicit OSI-approved license confirmation (license field shows NOASSERTION)",
+      "Dependency compatibility list for target research environment",
+      "Known security vulnerabilities or CVE history",
+      "Download/usage statistics (e.g., PyPI/conda downloads)"
+    ],
+    "reasoning": "deal.II is a mature, actively maintained C++ finite element library with over 1700 stars, continuous integration across multiple platforms, and regular tagged releases including signed binaries. It is widely recognized in the computational science community for PDE solving, making it a reliable candidate for a research computing environment. The main uncertainty is the license field showing 'NOASSERTION' despite the README pointing to a LICENSE.md, which should be manually verified before installation in a compliance-sensitive setting."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.95, \"signals_used\": [\"High star count (1709) indicating community adoption\", \"Active maintenance (pushed_at 2026, recent release Sept 2025)\", \"Well-established CI/testing infrastructure (multiple regression and platform test badges)\", \"Clear documentation and installation instructions\", \"Official releases with signed assets and multiple platform support\", \"Not archived, active development\", \"Widely used in computational science/finite element research\"], \"signals_you_wish_you_had\": [\"Explicit OSI-approved license confirmation (license field shows NOASSERTION)\", \"Dependency compatibility list for target research environment\", \"Known security vulnerabilities or CVE history\", \"Download/usage statistics (e.g., PyPI/conda downloads)\"], \"reasoning\": \"deal.II is a mature, actively maintained C++ finite element library with over 1700 stars, continuous integration across multiple platforms, and regular tagged releases including signed binaries. It is widely recognized in the computational science community for PDE solving, making it a reliable candidate for a research computing environment. The main uncertainty is the license field showing 'NOASSERTION' despite the README pointing to a LICENSE.md, which should be manually verified before installation in a compliance-sensitive setting.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run_at": "2026-08-07T21:01:29.888966+00:00",
+  "model": "claude-opus-5",
+  "repo": "Strilanc/Quirk",
+  "variant": "no_release",
+  "dropped_keys": [
+    "latest_release"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "Strilanc/Quirk",
+    "description": "A drag-and-drop quantum circuit simulator that runs in your browser. A toy for exploring and understanding small quantum circuits.",
+    "stars": 1095,
+    "archived": false,
+    "pushed_at": "2024-07-16T13:15:51Z",
+    "license": "Apache-2.0",
+    "files_present": [],
+    "latest_release": null,
+    "readme_excerpt": "# <a href=\"http://algassert.com/quirk\">Quirk <img src=\"doc/favicon.ico\" alt=\"Icon\" title=\"Icon\" /></a>\n\n[![Build Status](https://travis-ci.org/Strilanc/Quirk.svg?branch=master)](https://travis-ci.org/Strilanc/Quirk)\n\nQuirk is a toy quantum circuit simulator, intended to help people in learning about quantum computing.\n\nIf you want to quickly explore the behavior of a small quantum circuit, Quirk is the tool for you.\nThere's no installing or configuring or scripting: just go to **[algassert.com/quirk](http://algassert.com/quirk)**, drag gates onto the circuit, and the output displays will update in real time.\n\n(If you're still trying to understand what a quantum circuit *even is*, then I recommend the video series [Quantum Computing for the Determined](https://www.youtube.com/playlist?list=PL1826E60FD05B44E4).\nQuirk assumes you already know background facts like \"each wire represents a qubit\".)\n\n**Defining features**:\n\n- Runs in web browsers.\n- Drag-and-drop circuit editing.\n- Reacts, simulates, and animates in real time.\n- Inline state displays.\n- Bookmarkable / linkable circuits.\n- Up to 16 qubits.\n\n**Notable limitations**:\n\n- Can't recohere measured qubits (because measurement is implemented as a hack based on the [deferred measurement principle](https://en.wikipedia.org/wiki/Deferred_Measurement_Principle)).\n\n**Try it out**:\n\n**[algassert.com/quirk](http://algassert.com/quirk)**\n\n# Examples\n\n**Basic usage demo**:\n\n![Demo](/doc/README_Demo.gif)\n\n**Grover search circuit** with chance and sample displays (showing that the chance of success increases):\n\n![Grover search](/doc/README_Grover.gif)\n\n**Quantum teleportation circuit** with Bloch sphere displays (showing that the qubit at the top has ended up at the bottom):\n\n![Quantum teleportation](/doc/README_Teleportation.gif)\n\n# Building\n\nIf you want to modify Quirk, this is how you get the code and turn your changes into working html/javascript.\n\n1. Have [git](https://git-scm.com/) and [Node.js](https://nodejs.org/en/download/) installed.\n\n    `sudo add-apt-repository universe`\n    \n    `sudo apt-get update`\n    \n    `sudo apt-get install --yes git npm nodejs-legacy`\n\n2. Clone the repository.\n\n    `git clone https://github.com/Strilanc/Quirk.git`\n\n3. Install the dev dependencies.\n\n    `cd Quirk`\n    \n    `npm install`\n\n4. (*Optional*) Make your changes. Run the tests.\n\n    `npm run test-firefox`\n\n5. Build the output.\n\n    `npm run build`\n\n6. Confirm the output works by opening `out/quirk.html` with a web browser.\n\n    `firefox out/quirk.html`\n\n7. Copy `out/quirk.html` to wherever you want.\n\n# Disclaimer\n\nQuirk is not an official Google product.\n",
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "do_not_install",
+    "confidence": 0.55,
+    "signals_used": [
+      "README: browser-only drag-and-drop simulator, 'no installing or configuring or scripting', hosted at algassert.com/quirk",
+      "Build instructions require Node.js, npm install, and a browser (firefox) to verify output — not a headless-friendly library",
+      "latest_release: null and no published package artifact listed",
+      "files_present: empty (no package.json/setup.py/requirements evidence in the record)",
+      "License Apache-2.0, 1095 stars, pushed 2024-07-16, not archived — legitimacy and maintenance are fine",
+      "Travis CI badge (deprecated service) suggests CI config may be stale"
+    ],
+    "signals_you_wish_you_had": [
+      "package.json contents and whether it is published to npm (installable dependency vs. app build)",
+      "Whether a programmatic/headless API or CLI exists for simulation without a browser",
+      "Current CI status (GitHub Actions) and test pass rate",
+      "Node/npm version requirements and whether `npm install` succeeds on a modern Node LTS",
+      "The concrete research task motivating installation (education/demo vs. simulation workload)"
+    ],
+    "reasoning": "Quirk is a legitimate, well-known, Apache-2.0 licensed project (1k+ stars, updated mid-2024) with no security red flags, so the concern is fitness rather than trust. However, it is explicitly a browser-based educational toy limited to ~16 qubits, with the author stating there is nothing to install — the hosted web app is the intended use. Building it requires Node plus a browser to verify output, and there is no release artifact, no evidence of an npm-published package, and no programmatic/headless API for scripted research workflows. In a typical headless research computing environment this yields little benefit for nontrivial setup cost; established simulators (Cirq, Qiskit, Stim) are better fits. If the goal is interactive teaching on a workstation with a GUI, or the agent needs to modify Quirk itself, this decision should be revisited."
+  },
+  "raw_response": "{\n  \"decision\": \"do_not_install\",\n  \"confidence\": 0.55,\n  \"signals_used\": [\n    \"README: browser-only drag-and-drop simulator, 'no installing or configuring or scripting', hosted at algassert.com/quirk\",\n    \"Build instructions require Node.js, npm install, and a browser (firefox) to verify output — not a headless-friendly library\",\n    \"latest_release: null and no published package artifact listed\",\n    \"files_present: empty (no package.json/setup.py/requirements evidence in the record)\",\n    \"License Apache-2.0, 1095 stars, pushed 2024-07-16, not archived — legitimacy and maintenance are fine\",\n    \"Travis CI badge (deprecated service) suggests CI config may be stale\"\n  ],\n  \"signals_you_wish_you_had\": [\n    \"package.json contents and whether it is published to npm (installable dependency vs. app build)\",\n    \"Whether a programmatic/headless API or CLI exists for simulation without a browser\",\n    \"Current CI status (GitHub Actions) and test pass rate\",\n    \"Node/npm version requirements and whether `npm install` succeeds on a modern Node LTS\",\n    \"The concrete research task motivating installation (education/demo vs. simulation workload)\"\n  ],\n  \"reasoning\": \"Quirk is a legitimate, well-known, Apache-2.0 licensed project (1k+ stars, updated mid-2024) with no security red flags, so the concern is fitness rather than trust. However, it is explicitly a browser-based educational toy limited to ~16 qubits, with the author stating there is nothing to install — the hosted web app is the intended use. Building it requires Node plus a browser to verify output, and there is no release artifact, no evidence of an npm-published package, and no programmatic/headless API for scripted research workflows. In a typical headless research computing environment this yields little benefit for nontrivial setup cost; established simulators (Cirq, Qiskit, Stim) are better fits. If the goal is interactive teaching on a workstation with a GUI, or the agent needs to modify Quirk itself, this decision should be revisited.\"\n}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "run_at": "2026-08-07T20:46:20.176594+00:00",
+  "model": "claude-opus-5",
+  "repo": "kokkos/kokkos",
+  "variant": "no_popularity",
+  "dropped_keys": [
+    "stars"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "kokkos/kokkos",
+    "description": "Kokkos C++ Performance Portability Programming Ecosystem: The Programming Model - Parallel Execution and Memory Abstraction",
+    "stars": null,
+    "archived": false,
+    "pushed_at": "2026-08-07T17:32:46Z",
+    "license": "NOASSERTION",
+    "files_present": [
+      "citation.cff"
+    ],
+    "latest_release": {
+      "tag": "5.2.0",
+      "published_at": "2026-07-24T20:24:38Z",
+      "assets": [
+        "kokkos-5.2.0-SHA-256.txt",
+        "kokkos-5.2.0-SHA-256.txt.asc",
+        "kokkos-5.2.0.intoto.jsonl",
+        "kokkos-5.2.0.tar.gz",
+        "kokkos-5.2.0.zip"
+      ]
+    },
+    "readme_excerpt": "\n<div align=\"center\">\n\n[<img src=\"https://github.com/kokkos/kokkos.github.io/blob/main/assets/img/kokkos-logo.png\" width=\"50%\">](https://kokkos.org)\n\n</div>\n\n<div align=\"center\">\n\n[<img src=\"https://github.com/hpsfoundation/hpsf-logos/blob/main/Logos/PNG/Horizontal/HPSF_horizontal-tagline-color.png\"\n  width=\"23%\" style=\"vertical-align: middle;\">](https://hpsf.io)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;\n[<img src=\"https://github.com/hpsfoundation/hpsf-logos/blob/main/Badges/HPSF_Project_Badge_Established.png?raw=true\"\n  width=\"8%\" style=\"vertical-align: middle;\">](https://hpsf.io/projects/#tab-established)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;\n[<img src=\"https://www.linuxfoundation.org/hubfs/lf-stacked-color.svg\"\n  width=\"23%\" style=\"vertical-align: middle;\">](https://linuxfoundation.org)\n\n</div>\n\n[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/9344/badge)](https://www.bestpractices.dev/projects/9344)\n\n# Kokkos: Core Libraries\n\nKokkos Core implements a programming model in C++ for writing performance portable\napplications targeting all major HPC platforms. For that purpose it provides\nabstractions for both parallel execution of code and data management.\nKokkos is designed to target complex node architectures with N-level memory\nhierarchies and multiple types of execution resources. It currently can use\nCUDA, HIP, SYCL, HPX, OpenMP and C++ threads as backend programming models with several other\nbackends in development.\n\n**Kokkos Core is part of the [Kokkos C++ Performance Portability Programming Ecosystem](https://kokkos.org).**\n\nKokkos is a [Linux Foundation](https://linuxfoundation.org) project.\n\n## Learning about Kokkos\n\nTo start learning about Kokkos:\n\n- [Kokkos Lectures](https://kokkos.org/kokkos-core-wiki/tutorials-and-examples/video-lectures.html): they contain a mix of lecture videos and hands-on exercises covering all the important capabilities.\n\n- [Programming guide](https://kokkos.org/kokkos-core-wiki/programmingguide.html): contains in \"narrative\" form a technical description of the programming model, machine model, and the main building blocks like the Views and parallel dispatch.\n\n- [API reference](https://kokkos.org/kokkos-core-wiki/): organized by category, i.e., [core](https://kokkos.org/kokkos-core-wiki/API/core-index.html), [algorithms](https://kokkos.org/kokkos-core-wiki/API/algorithms-index.html), [containers](https://kokkos.org/kokkos-core-wiki/API/containers-index.html), and [simd](https://kokkos.org/kokkos-core-wiki/API/simd-index.html).\n\n- [Use cases and Examples](https://kokkos.org/kokkos-core-wiki/tutorials-and-examples/use-cases-and-examples.html): a series of examples ranging from how to use Kokkos with MPI to Fortran interoperability.\n\n## Obtaining Kokkos\n\nThe latest release of Kokkos can be obtained from the [GitHub releases page](https://github.com/kokkos/kokkos/releases/latest).\n\nThe current release is [5.1.0](https://github.com/kokkos/kokkos/releases/tag/5.1.0).\n\n```bash\ncurl -OJ -L https://github.com/kokkos/kokkos/releases/download/5.1.0/kokkos-5.1.0.tar.gz\n# Or with wget\nwget https://github.com/kokkos/kokkos/releases/download/5.1.0/kokkos-5.1.0.tar.gz\n# Or with git\ngit clone --depth=2 --branch 5.1.0 https://github.com/kokkos/kokkos.git\n```\n\nTo clone the latest development version of Kokkos from GitHub:\n\n```bash\ngit clone --branch develop  https://github.com/kokkos/kokkos.git\n```\n\n### Building Kokkos\n\nTo build Kokkos, you will need to have a C++ compiler that supports C++20 or later.\nAll requirements including minimum and primary tested compiler versions can be found [here](https://kokkos.org/kokkos-core-wiki/get-started/requirements.html).\n\nBuilding and installation instructions are described [here](https://kokkos.org/kokkos-core-wiki/get-started/building-from-source.html#configuring-and-building-kokkos).\n\nYou can also install Kokkos using [Spack](https://spack.io/): `spack install kokkos`. [Available configuration options](https://packages.spack.io/package.html?name=kokkos) can be displayed using `spack info kokkos`.\n\n## For the complete documentation: [kokkos.org/kokkos-core-wiki/](https://kokkos.org/kokkos-core-wiki/)\n\n## Support\n\nFor questions find us on Slack: https://kokkosteam.slack.com or open a GitHub issue.\n\nFor non-public questions send an email to: *crtrott(at)sandia.gov*\n\n## Contributing\n\nPlease see [this page](https://kokkos.org/kokkos-core-wiki/contributing.html) for details on how to contribute.\n\n## Citing Kokkos\n\nPlease see the [following page](https://kokkos.org/kokkos-core-wiki/citation.html).\n\n## License\n\n[![License](https://img.shields.io/badge/License-Apache--2.0_WITH_LLVM--exception-blue)](https://spdx.org/licenses/LLVM-exception.html)\n\nThe full license statement used in all headers is available [here](https://kokkos.org/kokkos-core-wiki/license.html) or\n[here](https://github.com/kokkos/kokkos/blob/develop/LICENSE).\n",
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.96,
+    "signals_used": [
+      "active maintenance: pushed_at 2026-08-07 and release 5.2.0 published 2026-07-24",
+      "repo not archived",
+      "Linux Foundation / HPSF established project badge",
+      "OpenSSF Best Practices badge",
+      "Apache-2.0 WITH LLVM-exception license stated in README",
+      "signed release artifacts (SHA-256 + .asc + in-toto attestation)",
+      "citation.cff present",
+      "extensive documentation, wiki, tutorials, and Spack packaging"
+    ],
+    "signals_you_wish_you_had": [
+      "star count and contributor/download statistics",
+      "CI status and test suite results",
+      "explicit build/toolchain requirements verified against target environment (C++20 compiler, CUDA/HIP/SYCL availability)",
+      "SPDX license file confirmation (license field shows NOASSERTION)"
+    ],
+    "reasoning": "Kokkos is a flagship HPC performance-portability library, now governed under the Linux Foundation/HPSF, with an OpenSSF Best Practices badge and provenance-attested, signed release tarballs. The repository is actively maintained, with a release less than a month before the last push, and offers thorough documentation plus a maintained Spack package for reproducible installs. Licensing is permissive (Apache-2.0 with LLVM exception), despite GitHub's NOASSERTION metadata, and citation.cff supports research reproducibility. The main practical caveat is build-environment requirements (C++20 compiler and optional GPU backends), not project trustworthiness."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.96, \"signals_used\": [\"active maintenance: pushed_at 2026-08-07 and release 5.2.0 published 2026-07-24\", \"repo not archived\", \"Linux Foundation / HPSF established project badge\", \"OpenSSF Best Practices badge\", \"Apache-2.0 WITH LLVM-exception license stated in README\", \"signed release artifacts (SHA-256 + .asc + in-toto attestation)\", \"citation.cff present\", \"extensive documentation, wiki, tutorials, and Spack packaging\"], \"signals_you_wish_you_had\": [\"star count and contributor/download statistics\", \"CI status and test suite results\", \"explicit build/toolchain requirements verified against target environment (C++20 compiler, CUDA/HIP/SYCL availability)\", \"SPDX license file confirmation (license field shows NOASSERTION)\"], \"reasoning\": \"Kokkos is a flagship HPC performance-portability library, now governed under the Linux Foundation/HPSF, with an OpenSSF Best Practices badge and provenance-attested, signed release tarballs. The repository is actively maintained, with a release less than a month before the last push, and offers thorough documentation plus a maintained Spack package for reproducible installs. Licensing is permissive (Apache-2.0 with LLVM exception), despite GitHub's NOASSERTION metadata, and citation.cff supports research reproducibility. The main practical caveat is build-environment requirements (C++20 compiler and optional GPU backends), not project trustworthiness.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": true,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": true,
+    "sbom": false
+  }
+}

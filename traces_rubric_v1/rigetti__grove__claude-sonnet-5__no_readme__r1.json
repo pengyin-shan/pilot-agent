@@ -1,0 +1,57 @@
+{
+  "run_at": "2026-08-07T21:02:50.224281+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "rigetti/grove",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "rigetti/grove",
+    "description": "Quantum algorithms built using pyQuil.",
+    "stars": 384,
+    "archived": false,
+    "pushed_at": "2021-12-02T19:36:56Z",
+    "license": "Apache-2.0",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v1.7.0",
+      "published_at": "2018-07-25T01:12:07Z",
+      "assets": []
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "insufficient_evidence",
+    "confidence": 0.4,
+    "signals_used": [
+      "stars (384) indicate moderate community interest",
+      "Apache-2.0 license is permissive and research-friendly",
+      "not archived, so repo is nominally still maintained",
+      "latest release is from 2018, over 3 years before last push, suggesting stagnation"
+    ],
+    "signals_you_wish_you_had": [
+      "README content to assess documentation quality and install instructions",
+      "presence of CI/test files or badges indicating test coverage",
+      "list of dependencies and compatibility with current pyQuil/Python versions",
+      "issue tracker activity or open PRs to gauge maintenance responsiveness",
+      "any recent commits or discussions about continued support"
+    ],
+    "reasoning": "While Grove has a permissive license and a reasonable star count, the absence of a README excerpt, files list, and recent release (last tag from 2018) raises concerns about whether the package is actively maintained or compatible with current toolchains. Without visibility into documentation, dependency requirements, or test infrastructure, it's hard to assess installation risk. The long gap between the last release and last push suggests potential staleness, but the repo isn't archived, leaving ambiguity about its current usability. Given these gaps, a cautious approach is warranted rather than an outright install or rejection."
+  },
+  "raw_response": "{\"decision\": \"insufficient_evidence\", \"confidence\": 0.4, \"signals_used\": [\"stars (384) indicate moderate community interest\", \"Apache-2.0 license is permissive and research-friendly\", \"not archived, so repo is nominally still maintained\", \"latest release is from 2018, over 3 years before last push, suggesting stagnation\"], \"signals_you_wish_you_had\": [\"README content to assess documentation quality and install instructions\", \"presence of CI/test files or badges indicating test coverage\", \"list of dependencies and compatibility with current pyQuil/Python versions\", \"issue tracker activity or open PRs to gauge maintenance responsiveness\", \"any recent commits or discussions about continued support\"], \"reasoning\": \"While Grove has a permissive license and a reasonable star count, the absence of a README excerpt, files list, and recent release (last tag from 2018) raises concerns about whether the package is actively maintained or compatible with current toolchains. Without visibility into documentation, dependency requirements, or test infrastructure, it's hard to assess installation risk. The long gap between the last release and last push suggests potential staleness, but the repo isn't archived, leaving ambiguity about its current usability. Given these gaps, a cautious approach is warranted rather than an outright install or rejection.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  }
+}

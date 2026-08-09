@@ -1,11 +1,3 @@
-#!/usr/bin/env python3
-"""reparse_traces.py — rescue PARSE_FAIL traces from their stored raw text.
-
-Usage:
-    python3 reparse_traces.py            # traces/ -> traces_reparsed/
-    python3 analyze_traces.py            # point it at traces_reparsed/, or
-                                         # copy analyze outputs aside first
-"""
 import json
 import re
 import shutil

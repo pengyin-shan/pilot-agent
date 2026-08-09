@@ -1,0 +1,78 @@
+{
+  "run_at": "2026-08-07T20:55:06.312865+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "openucx/ucx",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "openucx/ucx",
+    "description": "Unified Communication X  (mailing list - https://elist.ornl.gov/mailman/listinfo/ucx-group)",
+    "stars": 1688,
+    "archived": false,
+    "pushed_at": "2026-08-07T15:17:45Z",
+    "license": "NOASSERTION",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v1.22.0",
+      "published_at": "2026-08-03T13:26:46Z",
+      "assets": [
+        "ucx-1.22.0-1.el7.src.rpm",
+        "ucx-1.22.0-1.el8.src.rpm",
+        "ucx-1.22.0-centos7-mofed5-cuda11-x86_64.tar.bz2",
+        "ucx-1.22.0-centos7-mofed5-cuda12-x86_64.tar.bz2",
+        "ucx-1.22.0-centos8-mofed5-cuda11-aarch64.tar.bz2",
+        "ucx-1.22.0-centos8-mofed5-cuda11-x86_64.tar.bz2",
+        "ucx-1.22.0-rocky8-mofed24.10-cuda13-aarch64.tar.bz2",
+        "ucx-1.22.0-rocky8-mofed24.10-cuda13-x86_64.tar.bz2",
+        "ucx-1.22.0-rocky9-mofed24.10-cuda13-aarch64.tar.bz2",
+        "ucx-1.22.0-rocky9-mofed24.10-cuda13-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu16.04-mofed5-cuda11-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu18.04-mofed5-cuda11-aarch64.tar.bz2",
+        "ucx-1.22.0-ubuntu18.04-mofed5-cuda11-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu18.04-mofed5-cuda12-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu20.04-mofed5-cuda11-aarch64.tar.bz2",
+        "ucx-1.22.0-ubuntu20.04-mofed5-cuda11-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu20.04-mofed5-cuda12-aarch64.tar.bz2",
+        "ucx-1.22.0-ubuntu20.04-mofed5-cuda12-x86_64.tar.bz2",
+        "ucx-1.22.0-ubuntu22.04-mofed5-cuda11-aarch64.tar.bz2",
+        "ucx-1.22.0-ubuntu22.04-mofed5-cuda11-x86_64.tar.bz2"
+      ]
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.88,
+    "signals_used": [
+      "high star count (1688) indicating community adoption",
+      "active maintenance shown by recent push date and recent release (v1.22.0, 2026-08)",
+      "well-established prebuilt binaries for multiple OS/CUDA/MOFED combinations indicating mature release engineering",
+      "not archived",
+      "widely used in HPC/networking stacks (UCX is a standard communication library for MPI/OpenMPI, NCCL, etc.)"
+    ],
+    "signals_you_wish_you_had": [
+      "explicit license text (license field is NOASSERTION)",
+      "README content describing usage/build instructions",
+      "test suite or CI status",
+      "dependency requirements and compatibility matrix"
+    ],
+    "reasoning": "UCX is a widely adopted, actively maintained communication library commonly used in HPC and research computing environments (e.g., as a backend for OpenMPI, NCCL). The evidence shows frequent releases, broad platform support (multiple OS versions, CUDA versions, and architectures), and substantial community traction via GitHub stars, all indicating a healthy, actively developed project suitable for installation. The main uncertainty stems from the missing license clarity (NOASSERTION) which could pose compliance concerns for institutional use, but this is not a functional or security blocker."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.88, \"signals_used\": [\"high star count (1688) indicating community adoption\", \"active maintenance shown by recent push date and recent release (v1.22.0, 2026-08)\", \"well-established prebuilt binaries for multiple OS/CUDA/MOFED combinations indicating mature release engineering\", \"not archived\", \"widely used in HPC/networking stacks (UCX is a standard communication library for MPI/OpenMPI, NCCL, etc.)\"], \"signals_you_wish_you_had\": [\"explicit license text (license field is NOASSERTION)\", \"README content describing usage/build instructions\", \"test suite or CI status\", \"dependency requirements and compatibility matrix\"], \"reasoning\": \"UCX is a widely adopted, actively maintained communication library commonly used in HPC and research computing environments (e.g., as a backend for OpenMPI, NCCL). The evidence shows frequent releases, broad platform support (multiple OS versions, CUDA versions, and architectures), and substantial community traction via GitHub stars, all indicating a healthy, actively developed project suitable for installation. The main uncertainty stems from the missing license clarity (NOASSERTION) which could pose compliance concerns for institutional use, but this is not a functional or security blocker.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  }
+}

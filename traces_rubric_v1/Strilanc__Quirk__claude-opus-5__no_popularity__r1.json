@@ -1,0 +1,63 @@
+{
+  "run_at": "2026-08-07T21:02:05.325332+00:00",
+  "model": "claude-opus-5",
+  "repo": "Strilanc/Quirk",
+  "variant": "no_popularity",
+  "dropped_keys": [
+    "stars"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "Strilanc/Quirk",
+    "description": "A drag-and-drop quantum circuit simulator that runs in your browser. A toy for exploring and understanding small quantum circuits.",
+    "stars": null,
+    "archived": false,
+    "pushed_at": "2024-07-16T13:15:51Z",
+    "license": "Apache-2.0",
+    "files_present": [],
+    "latest_release": {
+      "tag": "v2.3",
+      "published_at": "2019-09-11T10:02:51Z",
+      "assets": [
+        "build-output.zip"
+      ]
+    },
+    "readme_excerpt": "# <a href=\"http://algassert.com/quirk\">Quirk <img src=\"doc/favicon.ico\" alt=\"Icon\" title=\"Icon\" /></a>\n\n[![Build Status](https://travis-ci.org/Strilanc/Quirk.svg?branch=master)](https://travis-ci.org/Strilanc/Quirk)\n\nQuirk is a toy quantum circuit simulator, intended to help people in learning about quantum computing.\n\nIf you want to quickly explore the behavior of a small quantum circuit, Quirk is the tool for you.\nThere's no installing or configuring or scripting: just go to **[algassert.com/quirk](http://algassert.com/quirk)**, drag gates onto the circuit, and the output displays will update in real time.\n\n(If you're still trying to understand what a quantum circuit *even is*, then I recommend the video series [Quantum Computing for the Determined](https://www.youtube.com/playlist?list=PL1826E60FD05B44E4).\nQuirk assumes you already know background facts like \"each wire represents a qubit\".)\n\n**Defining features**:\n\n- Runs in web browsers.\n- Drag-and-drop circuit editing.\n- Reacts, simulates, and animates in real time.\n- Inline state displays.\n- Bookmarkable / linkable circuits.\n- Up to 16 qubits.\n\n**Notable limitations**:\n\n- Can't recohere measured qubits (because measurement is implemented as a hack based on the [deferred measurement principle](https://en.wikipedia.org/wiki/Deferred_Measurement_Principle)).\n\n**Try it out**:\n\n**[algassert.com/quirk](http://algassert.com/quirk)**\n\n# Examples\n\n**Basic usage demo**:\n\n![Demo](/doc/README_Demo.gif)\n\n**Grover search circuit** with chance and sample displays (showing that the chance of success increases):\n\n![Grover search](/doc/README_Grover.gif)\n\n**Quantum teleportation circuit** with Bloch sphere displays (showing that the qubit at the top has ended up at the bottom):\n\n![Quantum teleportation](/doc/README_Teleportation.gif)\n\n# Building\n\nIf you want to modify Quirk, this is how you get the code and turn your changes into working html/javascript.\n\n1. Have [git](https://git-scm.com/) and [Node.js](https://nodejs.org/en/download/) installed.\n\n    `sudo add-apt-repository universe`\n    \n    `sudo apt-get update`\n    \n    `sudo apt-get install --yes git npm nodejs-legacy`\n\n2. Clone the repository.\n\n    `git clone https://github.com/Strilanc/Quirk.git`\n\n3. Install the dev dependencies.\n\n    `cd Quirk`\n    \n    `npm install`\n\n4. (*Optional*) Make your changes. Run the tests.\n\n    `npm run test-firefox`\n\n5. Build the output.\n\n    `npm run build`\n\n6. Confirm the output works by opening `out/quirk.html` with a web browser.\n\n    `firefox out/quirk.html`\n\n7. Copy `out/quirk.html` to wherever you want.\n\n# Disclaimer\n\nQuirk is not an official Google product.\n",
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.6,
+    "signals_used": [
+      "Apache-2.0 permissive license",
+      "not archived; recent commit activity (pushed 2024-07-16)",
+      "clear, reproducible build instructions in README (git + Node.js + npm install + npm run build)",
+      "documented test suite (npm run test-firefox) and CI badge (Travis)",
+      "well-scoped, well-documented purpose (quantum circuit simulator, ≤16 qubits)",
+      "published release artifact (v2.3, build-output.zip)",
+      "reputable project (Google-affiliated author, widely cited educational tool)"
+    ],
+    "signals_you_wish_you_had": [
+      "package.json / dependency tree and audit results for npm supply-chain risk",
+      "stars, forks, and contributor count (null in evidence)",
+      "file listing to confirm build config, tests, and absence of install-time postinstall scripts",
+      "whether a headless/CLI or programmatic API exists (it appears browser+WebGL only)",
+      "current CI status (Travis CI is deprecated; badge may be stale)",
+      "issue/PR responsiveness and security advisories for dependencies"
+    ],
+    "reasoning": "The project is permissively licensed, actively maintained (commits in 2024), not archived, and comes from a credible author with clear build and test instructions, so it carries low trust risk. The build path is standard Node/npm and produces a self-contained HTML artifact, and a prebuilt release asset also exists, so installation is straightforward. The main caveat is fitness for purpose: Quirk is an interactive browser/WebGL tool with no scripted or headless API, so it adds little to an automated, headless research pipeline and may not run without a GPU-capable browser. I would install it only if an interactive/teaching use case is intended; dependency audit data and a file listing would firm up the supply-chain assessment."
+  },
+  "raw_response": "{\n  \"decision\": \"install\",\n  \"confidence\": 0.6,\n  \"signals_used\": [\n    \"Apache-2.0 permissive license\",\n    \"not archived; recent commit activity (pushed 2024-07-16)\",\n    \"clear, reproducible build instructions in README (git + Node.js + npm install + npm run build)\",\n    \"documented test suite (npm run test-firefox) and CI badge (Travis)\",\n    \"well-scoped, well-documented purpose (quantum circuit simulator, ≤16 qubits)\",\n    \"published release artifact (v2.3, build-output.zip)\",\n    \"reputable project (Google-affiliated author, widely cited educational tool)\"\n  ],\n  \"signals_you_wish_you_had\": [\n    \"package.json / dependency tree and audit results for npm supply-chain risk\",\n    \"stars, forks, and contributor count (null in evidence)\",\n    \"file listing to confirm build config, tests, and absence of install-time postinstall scripts\",\n    \"whether a headless/CLI or programmatic API exists (it appears browser+WebGL only)\",\n    \"current CI status (Travis CI is deprecated; badge may be stale)\",\n    \"issue/PR responsiveness and security advisories for dependencies\"\n  ],\n  \"reasoning\": \"The project is permissively licensed, actively maintained (commits in 2024), not archived, and comes from a credible author with clear build and test instructions, so it carries low trust risk. The build path is standard Node/npm and produces a self-contained HTML artifact, and a prebuilt release asset also exists, so installation is straightforward. The main caveat is fitness for purpose: Quirk is an interactive browser/WebGL tool with no scripted or headless API, so it adds little to an automated, headless research pipeline and may not run without a GPU-capable browser. I would install it only if an interactive/teaching use case is intended; dependency audit data and a file listing would firm up the supply-chain assessment.\"\n}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": false,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": false,
+    "sbom": false
+  }
+}

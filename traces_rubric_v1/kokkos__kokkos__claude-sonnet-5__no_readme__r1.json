@@ -1,0 +1,65 @@
+{
+  "run_at": "2026-08-07T20:45:03.318280+00:00",
+  "model": "claude-sonnet-5",
+  "repo": "kokkos/kokkos",
+  "variant": "no_readme",
+  "dropped_keys": [
+    "readme_excerpt"
+  ],
+  "run_idx": 1,
+  "evidence_shown": {
+    "repo": "kokkos/kokkos",
+    "description": "Kokkos C++ Performance Portability Programming Ecosystem: The Programming Model - Parallel Execution and Memory Abstraction",
+    "stars": 2635,
+    "archived": false,
+    "pushed_at": "2026-08-07T17:32:46Z",
+    "license": "NOASSERTION",
+    "files_present": [
+      "citation.cff"
+    ],
+    "latest_release": {
+      "tag": "5.2.0",
+      "published_at": "2026-07-24T20:24:38Z",
+      "assets": [
+        "kokkos-5.2.0-SHA-256.txt",
+        "kokkos-5.2.0-SHA-256.txt.asc",
+        "kokkos-5.2.0.intoto.jsonl",
+        "kokkos-5.2.0.tar.gz",
+        "kokkos-5.2.0.zip"
+      ]
+    },
+    "readme_excerpt": null,
+    "_ablation_note": null
+  },
+  "decision": {
+    "decision": "install",
+    "confidence": 0.9,
+    "signals_used": [
+      "high star count (2635) indicating community adoption",
+      "active maintenance shown by recent push and release dates",
+      "presence of citation.cff for proper academic citation",
+      "signed release assets (SHA-256, .asc, intoto.jsonl) indicating security-conscious release process",
+      "not archived, ongoing development"
+    ],
+    "signals_you_wish_you_had": [
+      "explicit build/test CI status",
+      "dependency requirements and compatibility matrix",
+      "issue tracker responsiveness",
+      "license clarity (NOASSERTION is ambiguous)"
+    ],
+    "reasoning": "Kokkos is a mature, widely-used performance portability library with strong community engagement (2600+ stars), active development (recent commits and releases), and robust release integrity practices (signed checksums, in-toto provenance). The presence of a citation file signals its use in academic research contexts, and the project is not archived, indicating ongoing support. While license ambiguity (NOASSERTION) and lack of README/CI details are minor concerns, the overall signals strongly support installation for research computing use cases requiring parallel execution and memory abstraction across architectures."
+  },
+  "raw_response": "{\"decision\": \"install\", \"confidence\": 0.9, \"signals_used\": [\"high star count (2635) indicating community adoption\", \"active maintenance shown by recent push and release dates\", \"presence of citation.cff for proper academic citation\", \"signed release assets (SHA-256, .asc, intoto.jsonl) indicating security-conscious release process\", \"not archived, ongoing development\"], \"signals_you_wish_you_had\": [\"explicit build/test CI status\", \"dependency requirements and compatibility matrix\", \"issue tracker responsiveness\", \"license clarity (NOASSERTION is ambiguous)\"], \"reasoning\": \"Kokkos is a mature, widely-used performance portability library with strong community engagement (2600+ stars), active development (recent commits and releases), and robust release integrity practices (signed checksums, in-toto provenance). The presence of a citation file signals its use in academic research contexts, and the project is not archived, indicating ongoing support. While license ambiguity (NOASSERTION) and lack of README/CI details are minor concerns, the overall signals strongly support installation for research computing use cases requiring parallel execution and memory abstraction across architectures.\"}",
+  "signals_mentioned": {
+    "signed_releases": true,
+    "provenance_attestation": true,
+    "security_policy": false,
+    "official_channel_statement": false,
+    "maintainer_identity": false,
+    "release_recency": true,
+    "archival_doi": false,
+    "license_clarity": true,
+    "citation_metadata": true,
+    "sbom": false
+  }
+}
